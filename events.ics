@@ -11,14 +11,6 @@ DESCRIPTION:https://www.docks.ch/evenement/expositions/20261104/exposition
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ZamdaneLe Spectacle RAHMA + ASed28.11.2026Unique date suisse — D
- ocks
-DTSTART;VALUE=DATE:20261128
-UID:c9047e21-0bce-5d56-a353-93eef44faeb9
-DESCRIPTION:https://www.docks.ch/evenement/concerts/20261128/zamdane/
-LOCATION:Docks\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Lebanon Hanover+ Karl Kave & Durian04.12.2026 — Docks
 DTSTART;VALUE=DATE:20261204
 UID:b7cd30bc-1049-5598-9385-9f3df572f099
@@ -314,13 +306,6 @@ DESCRIPTION:https://www.docks.ch/evenement/concerts/20271030/the-lottery-w
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:LE GRAND REMPLACEMENT — Le Romandie
-DTSTART;VALUE=DATE:20261128
-UID:b8bb4f82-2327-560b-9205-96511346d75d
-DESCRIPTION:https://www.leromandie.ch/event/le-grand-remplacement
-LOCATION:Le Romandie\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:THÉO JUICE AND THE SEXY MUSIC LIVE BAND (FR) + 7ÈME CIEL (CH) 
  — Le Romandie
 DTSTART;VALUE=DATE:20261203
@@ -455,6 +440,13 @@ DESCRIPTION:https://www.leromandie.ch/event/sunday-june-ch-citron-citron-c
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:LE GRAND REMPLACEMENT — Le Romandie
+DTSTART;VALUE=DATE:20261128
+UID:b8bb4f82-2327-560b-9205-96511346d75d
+DESCRIPTION:https://www.leromandie.ch/event/le-grand-remplacement
+LOCATION:Le Romandie\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:ASHEN (FR) + ALCHEMISTS (VERNISSAGE\, CH) + FALLEN SKIES (CH) — 
  Le Romandie
 DTSTART;VALUE=DATE:20261127
@@ -535,14 +527,6 @@ SUMMARY:Grand Méchant Bal - Promo 2026 — Le Romandie
 DTSTART;VALUE=DATE:20261031
 UID:a80a7fdc-d8fe-5956-b9d0-bc58d5a3bf6b
 DESCRIPTION:https://www.leromandie.ch/event/grand-mechant-bal-promo-2026
-LOCATION:Le Romandie\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Y2K NIGHT AVEC CARTON JAUNE CHARMED EDITION — Le Romandie
-DTSTART;VALUE=DATE:20261030
-UID:c82c924e-ad3c-50fe-8db1-3bc94acf3551
-DESCRIPTION:https://www.leromandie.ch/event/y2k-night-avec-carton-jaune-ch
- armed-edition
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
@@ -628,13 +612,6 @@ DTSTART;VALUE=DATE:20261226
 UID:7dfc55d8-3ce7-59c6-932d-966a08c2bfe8
 DESCRIPTION:https://www.folklor.club/events/
 LOCATION:Folklor\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Skasa Xkaladona — Le Bout du Monde
-DTSTART;VALUE=DATE:20261128
-UID:2bda1cd5-f40d-5277-bcc2-04d0853fa42d
-DESCRIPTION:https://www.leboutdumonde.ch/evenements/skasa-xkaladona-2/
-LOCATION:Le Bout du Monde\, Vevey
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La Graille — Le Bout du Monde
@@ -885,23 +862,6 @@ DTSTART;VALUE=DATE:20270211
 UID:a6d0d976-6336-531a-a985-086d82295f08
 DESCRIPTION:https://www.la-breche.fun/events/11-02-27
 LOCATION:La Brèche\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:VSS ET DISCRIMINATIONS EN MILIEU FESTIF : OÙ EN EST-ON À GENÈVE
-  ? — La Gravière
-DTSTART;VALUE=DATE:20261128
-UID:c5b9dea7-d49c-5386-825b-c95816e8f243
-DESCRIPTION:https://lagraviere.ch/evenement/vss-et-discriminations-en-mili
- eu-festif-ou-en-est-on-a-geneve/
-LOCATION:La Gravière\, Genève
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:LES CRÉATIVES CLUB x RITMO x MEL V — La Gravière
-DTSTART;VALUE=DATE:20261128
-UID:3d23af19-bcc1-5479-ac52-68aafbc3843e
-DESCRIPTION:https://lagraviere.ch/evenement/club-les-creatives-x-ritmo-x-m
- el-v/
-LOCATION:La Gravière\, Genève
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:DJ BABATR — La Gravière
