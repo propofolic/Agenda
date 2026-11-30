@@ -27,9 +27,10 @@ DESCRIPTION:https://www.docks.ch/evenement/concerts/20261205/paris-paloma/
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:CORY WONG& SPECIAL GUESTS08.12.2026The Fretboard Odyssey — Docks
+SUMMARY:CORY WONG& SPECIAL GUESTS08.12.2026 - Derniers billetsThe Fretboar
+ d Odyssey — Docks
 DTSTART;VALUE=DATE:20261208
-UID:6d7d5549-d72e-572d-bf6a-08bd20cec47f
+UID:9619b1f7-ac56-5c35-aee4-b71267397523
 DESCRIPTION:https://www.docks.ch/evenement/concerts/20261208/cory-wong/
 LOCATION:Docks\, Lausanne
 END:VEVENT
@@ -94,6 +95,13 @@ DESCRIPTION:https://www.docks.ch/evenement/concerts/20270124/altin-gun-2/
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:MillaCONCERT RELAX26.01.2027 — Docks
+DTSTART;VALUE=DATE:20270126
+UID:35c395d4-ea65-5319-8a44-89cb60c947e6
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270126/milla/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Jesse Welles03.02.2027Unique date suisse — Docks
 DTSTART;VALUE=DATE:20270203
 UID:94ecc5bc-92a4-56b6-bedb-2d68df00bbf1
@@ -101,9 +109,9 @@ DESCRIPTION:https://www.docks.ch/evenement/concerts/20270203/jesse-welles/
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Laibach13.02.2027 — Docks
+SUMMARY:Laibach13.02.2027SANS PREMIÈRE PARTIE — Docks
 DTSTART;VALUE=DATE:20270213
-UID:36e82742-e4d5-59f4-a0b9-950a1bad3bc2
+UID:b37f362b-327b-5035-a6ce-678d2a6e9e58
 DESCRIPTION:https://www.docks.ch/evenement/concerts/20270213/laibach-4/
 LOCATION:Docks\, Lausanne
 END:VEVENT
@@ -440,6 +448,13 @@ DESCRIPTION:https://www.leromandie.ch/event/sunday-june-ch-citron-citron-c
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:AYMCE (FR) + SUPPORT — Le Romandie
+DTSTART;VALUE=DATE:20270414
+UID:1b2f9b3e-e8eb-512b-9acc-102b7d73b2d5
+DESCRIPTION:https://www.leromandie.ch/event/aymce-fr-support
+LOCATION:Le Romandie\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:LE GRAND REMPLACEMENT — Le Romandie
 DTSTART;VALUE=DATE:20261128
 UID:b8bb4f82-2327-560b-9205-96511346d75d
@@ -530,13 +545,6 @@ DESCRIPTION:https://www.leromandie.ch/event/grand-mechant-bal-promo-2026
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Querelle — Folklor
-DTSTART;VALUE=DATE:20261128
-UID:5cce3d1f-b442-5f65-b288-b747f198ee5b
-DESCRIPTION:https://www.folklor.club/events/
-LOCATION:Folklor\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:The Studio — Folklor
 DTSTART;VALUE=DATE:20261203
 UID:dc072fc4-09e4-5b6e-8c77-c994f72eede3
@@ -614,11 +622,115 @@ DESCRIPTION:https://www.folklor.club/events/
 LOCATION:Folklor\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:La Graille — Le Bout du Monde
-DTSTART;VALUE=DATE:20261129
-UID:e009a5a7-7fe0-5060-9d3f-8a466f9ef678
-DESCRIPTION:https://www.leboutdumonde.ch/evenements/la-graille-20/
-LOCATION:Le Bout du Monde\, Vevey
+SUMMARY:l’Alchimie du Rire Comedy club Stand up — Les Citrons Masqués
+DTSTART;VALUE=DATE:20261203
+UID:60ebe44c-cf58-54e8-8533-5152e23e060f
+DESCRIPTION:https://citronsmasques.ch/events/lalchimie-du-rire-comedy-club
+ -stand-up/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Brothers on the run//Verron Country folk rock — Les Citrons Masq
+ ués
+DTSTART;VALUE=DATE:20261204
+UID:6e3f0805-c7d7-5fe7-b2f2-76cf7d05a0fc
+DESCRIPTION:https://citronsmasques.ch/events/brothers-on-the-run-verron/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Zouk & Kompa Dance — Les Citrons Masqués
+DTSTART;VALUE=DATE:20261205
+UID:11e35b9e-e56d-5110-8141-a6ceb60800e8
+DESCRIPTION:https://citronsmasques.ch/events/zouk-kompa-2/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Psarades Folk balkanique — Les Citrons Masqués
+DTSTART;VALUE=DATE:20261211
+UID:c77b74da-86c8-5bae-a4a5-ad0f7175b549
+DESCRIPTION:https://citronsmasques.ch/events/psarades/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:JEWLY (F) Heavy Rock blues — Les Citrons Masqués
+DTSTART;VALUE=DATE:20261212
+UID:d7afac1d-99c4-58b9-82e8-1b1b725d064b
+DESCRIPTION:https://citronsmasques.ch/events/jewly-f/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NOVAJAM Jazz standars — Les Citrons Masqués
+DTSTART;VALUE=DATE:20261218
+UID:f1626690-5b56-529e-869e-18cbe11e4b0d
+DESCRIPTION:https://citronsmasques.ch/events/novajam-2/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lord Bishop Rocks// DÏRT BÖUND Hendrixian Motör Funk — Les Ci
+ trons Masqués
+DTSTART;VALUE=DATE:20261219
+UID:b0ce27e4-02de-5271-a2f7-2a938df4c955
+DESCRIPTION:https://citronsmasques.ch/events/lord-bishop-rocks/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Portobello Citrons Market Fenêtre de l’avant Expo/brocante — 
+ Les Citrons Masqués
+DTSTART;VALUE=DATE:20261222
+UID:587fa53b-83b8-5ebf-b391-f92fe6e21a3a
+DESCRIPTION:https://citronsmasques.ch/events/portobello-citrons-market/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Portobello Citrons Market Brocante — Les Citrons Masqués
+DTSTART;VALUE=DATE:20261223
+UID:356c515b-595a-551c-a543-9b156f72fff0
+DESCRIPTION:https://citronsmasques.ch/events/portobello-citrons-market-2/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sounds Of Queen Tribute Queen — Les Citrons Masqués
+DTSTART;VALUE=DATE:20270109
+UID:43e642bb-c32e-584b-8acf-e34da56a0f7a
+DESCRIPTION:https://citronsmasques.ch/events/lords-of-queen/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:B sharp(B#) & Sounds Like Rabbits Rock — Les Citrons Masqués
+DTSTART;VALUE=DATE:20270116
+UID:d7411ebc-d943-5859-bbad-76038ac2e005
+DESCRIPTION:https://citronsmasques.ch/events/b-sharpb-sounds-like-rabbits/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ZOUK & KOMPA La mensuelle — Les Citrons Masqués
+DTSTART;VALUE=DATE:20270123
+UID:46f86d3e-3dc5-5937-bb3b-a129c67fe472
+DESCRIPTION:https://citronsmasques.ch/events/zouk-kompa/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tech to Hard tech Techno / Hard techno — Les Citrons Masqués
+DTSTART;VALUE=DATE:20270129
+UID:da0965a1-a91a-5aff-86ec-9d782ea442b6
+DESCRIPTION:https://citronsmasques.ch/events/tech-to-hard-tech/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Karaoke « Djette’s Angel around Venus » — Les Citrons Masqu
+ és
+DTSTART;VALUE=DATE:20270130
+UID:a36ee606-43bc-5bbc-b3d4-d7138bbe9c0d
+DESCRIPTION:https://citronsmasques.ch/events/apero-karaoke/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chris Savourey (F) & NEVERFALL Hard rock/Power vintage Rock n'roll
+  — Les Citrons Masqués
+DTSTART;VALUE=DATE:20270205
+UID:60d0e76a-fd24-5be2-a4eb-c1074f4aa59f
+DESCRIPTION:https://citronsmasques.ch/events/chris-savourey-f-neverfall/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gaouta — Le Bout du Monde
