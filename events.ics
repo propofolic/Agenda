@@ -259,6 +259,13 @@ DESCRIPTION:https://www.docks.ch/evenement/concerts/20270410/zelie/
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Meute15.04.2027Unique date suisse — Docks
+DTSTART;VALUE=DATE:20270415
+UID:fdd7e7a8-ae04-51e2-9c60-46eabe941b0c
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270415/meute-2/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Ministry+ Die Krupps17.04.2027Unique date suisse — Docks
 DTSTART;VALUE=DATE:20270417
 UID:0bd0d988-3daa-5a49-a4fd-074a501da005
@@ -306,11 +313,25 @@ DESCRIPTION:https://www.docks.ch/evenement/concerts/20270522/lambrini-girl
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Iron & Wine23.06.2027Unique date suisse — Docks
+DTSTART;VALUE=DATE:20270623
+UID:86eb2ab0-f01a-51e1-bcc0-e1150ef694a2
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270623/iron-wine/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Lottery Winners30.10.2027 — Docks
 DTSTART;VALUE=DATE:20271030
 UID:9226d52b-6df9-5883-b916-9cf74c6ec810
 DESCRIPTION:https://www.docks.ch/evenement/concerts/20271030/the-lottery-w
  inners/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LinLin25.11.2027 — Docks
+DTSTART;VALUE=DATE:20271125
+UID:b4e45ed7-29b9-50a4-9390-bf4a4b906122
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20271125/linlin/
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
@@ -361,9 +382,9 @@ DESCRIPTION:https://www.leromandie.ch/event/coilguns-vernissage2-ch-suppor
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:TÄRA (IT/PS) + SUPPORT — Le Romandie
+SUMMARY:TÄRA (IT/PS) + MANÉ (CH) — Le Romandie
 DTSTART;VALUE=DATE:20261217
-UID:12dedea5-c316-5572-8bea-d4e524863919
+UID:0894efdb-4eb3-52f5-89a5-183e344ddc20
 DESCRIPTION:https://www.leromandie.ch/event/tara-itps-support
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
@@ -615,6 +636,13 @@ DESCRIPTION:https://www.folklor.club/events/
 LOCATION:Folklor\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Liquid Dimensions XMAS EDITION — Folklor
+DTSTART;VALUE=DATE:20261225
+UID:e64d7e1e-d3d0-5a6d-90ee-320ca00810e2
+DESCRIPTION:https://www.folklor.club/events/
+LOCATION:Folklor\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Groove & Juicy — Folklor
 DTSTART;VALUE=DATE:20261226
 UID:7dfc55d8-3ce7-59c6-932d-966a08c2bfe8
@@ -730,6 +758,13 @@ SUMMARY:Chris Savourey (F) & NEVERFALL Hard rock/Power vintage Rock n'roll
 DTSTART;VALUE=DATE:20270205
 UID:60d0e76a-fd24-5be2-a4eb-c1074f4aa59f
 DESCRIPTION:https://citronsmasques.ch/events/chris-savourey-f-neverfall/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bob’s Not Dead! & Guest Punk/Rock — Les Citrons Masqués
+DTSTART;VALUE=DATE:20270508
+UID:3ea47b42-adc3-53d3-b536-c6be185ec83e
+DESCRIPTION:https://citronsmasques.ch/events/bobs-not-dead/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
@@ -990,10 +1025,38 @@ DESCRIPTION:https://lagraviere.ch/evenement/la-graverie-14/
 LOCATION:La Gravière\, Genève
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:LE CABARET B.E.T. — La Gravière
+DTSTART;VALUE=DATE:20261210
+UID:09dc8e35-8c91-58da-9875-99046ca79a83
+DESCRIPTION:https://lagraviere.ch/evenement/le-cabaret-b-e-t-6/
+LOCATION:La Gravière\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TOOLS OF RESISTANCE X ORPHIA — La Gravière
+DTSTART;VALUE=DATE:20261211
+UID:a243d82c-0473-5629-b38d-0bf6f82c6653
+DESCRIPTION:https://lagraviere.ch/evenement/tools-of-resistance/
+LOCATION:La Gravière\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AMOR — La Gravière
+DTSTART;VALUE=DATE:20261212
+UID:4bfbf702-f81e-5920-b183-666564e87d01
+DESCRIPTION:https://lagraviere.ch/evenement/amor/
+LOCATION:La Gravière\, Genève
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:DERESTRICT — La Gravière
 DTSTART;VALUE=DATE:20261218
 UID:1836162a-547a-50d1-8714-6b370ff3f1c7
 DESCRIPTION:https://lagraviere.ch/evenement/derestrict-7/
+LOCATION:La Gravière\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LA GRAVERIE DE NOËL — La Gravière
+DTSTART;VALUE=DATE:20261226
+UID:22086672-adcd-5fa4-8f73-b5ed1e43ed2f
+DESCRIPTION:https://lagraviere.ch/evenement/la-graverie-de-noel/
 LOCATION:La Gravière\, Genève
 END:VEVENT
 BEGIN:VEVENT
