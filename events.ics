@@ -102,6 +102,13 @@ DESCRIPTION:https://www.docks.ch/evenement/concerts/20270126/milla/
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:ParsimonyProxima28.01.2027Concert dans le Café — Docks
+DTSTART;VALUE=DATE:20270128
+UID:d7833307-7d90-5a25-8db3-fc9d186ca93b
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270128/parsimony/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Jesse Welles03.02.2027Unique date suisse — Docks
 DTSTART;VALUE=DATE:20270203
 UID:94ecc5bc-92a4-56b6-bedb-2d68df00bbf1
@@ -433,6 +440,13 @@ DESCRIPTION:https://www.leromandie.ch/event/creme-solaire-ch-support
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:YOUSSEF SWATT'S (BE) + SUPPORT — Le Romandie
+DTSTART;VALUE=DATE:20270311
+UID:5e4dbdf2-51e7-599a-85bc-220530c7c38b
+DESCRIPTION:https://www.leromandie.ch/event/youssef-swatts-be-support
+LOCATION:Le Romandie\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:FAT DOG (UK) + SUPPORT — Le Romandie
 DTSTART;VALUE=DATE:20270316
 UID:f28fc53b-3d5e-5558-aa22-c7e0d1b3999e
@@ -666,9 +680,9 @@ DESCRIPTION:https://citronsmasques.ch/events/brothers-on-the-run-verron/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Zouk & Kompa Dance — Les Citrons Masqués
+SUMMARY:Zouk & Kompa Annulé Dance — Les Citrons Masqués
 DTSTART;VALUE=DATE:20261205
-UID:11e35b9e-e56d-5110-8141-a6ceb60800e8
+UID:701e9679-69f3-5138-85cd-c52b7b314214
 DESCRIPTION:https://citronsmasques.ch/events/zouk-kompa-2/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
@@ -731,13 +745,6 @@ DESCRIPTION:https://citronsmasques.ch/events/b-sharpb-sounds-like-rabbits/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ZOUK & KOMPA La mensuelle — Les Citrons Masqués
-DTSTART;VALUE=DATE:20270123
-UID:46f86d3e-3dc5-5937-bb3b-a129c67fe472
-DESCRIPTION:https://citronsmasques.ch/events/zouk-kompa/
-LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Tech to Hard tech Techno / Hard techno — Les Citrons Masqués
 DTSTART;VALUE=DATE:20270129
 UID:da0965a1-a91a-5aff-86ec-9d782ea442b6
@@ -761,9 +768,9 @@ DESCRIPTION:https://citronsmasques.ch/events/chris-savourey-f-neverfall/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bob’s Not Dead! & Guest Punk/Rock — Les Citrons Masqués
+SUMMARY:Bob’s Not Dead! & Trash & Co Punk/Rock — Les Citrons Masqués
 DTSTART;VALUE=DATE:20270508
-UID:3ea47b42-adc3-53d3-b536-c6be185ec83e
+UID:add89638-e6d2-5ad3-9014-4e5ab5b937b4
 DESCRIPTION:https://citronsmasques.ch/events/bobs-not-dead/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
@@ -960,6 +967,15 @@ DESCRIPTION:https://rez-usine.ch/portfolio-item/16-04-27-luiza/
 LOCATION:Le Rez-Usine\, Genève
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:SAINT-PATRICK: CELKILT + HIGH SEA LOOTERS + LA JAVA NOIRE — Le R
+ ez-Usine
+DTSTART;VALUE=DATE:20270317
+UID:db417a98-d008-5709-a3ca-502885cdf1eb
+DESCRIPTION:https://rez-usine.ch/portfolio-item/17-03-27-saint-patrick-cel
+ kilt-high-sea-looters-la-java-noire/
+LOCATION:Le Rez-Usine\, Genève
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:jeudi 12 . 03  Film 2 Swimming Pool — La Brèche
 DTSTART;VALUE=DATE:20261203
 UID:398cf64e-f3cd-536b-8954-efe2ea9b020c
@@ -1060,13 +1076,11 @@ DESCRIPTION:https://lagraviere.ch/evenement/la-graverie-de-noel/
 LOCATION:La Gravière\, Genève
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Sacred Reich [US] Thrash metal The Ruins of Beverast [DE] Doom met
- al Imha Tarikat [DE] Black metal Esoteric [UK] Doom metal — Post Tenebra
- s Rock
-DTSTART;VALUE=DATE:20261202
-UID:9b84c4ea-fdcf-5963-8d50-6eb93127982b
-DESCRIPTION:https://ptrnet.ch/evenement/the-ruins-of-beverast/
-LOCATION:Post Tenebras Rock (L'Usine)\, Genève
+SUMMARY:HIP HOP LIVE! — La Gravière
+DTSTART;VALUE=DATE:20270416
+UID:a9326336-afde-5078-a4de-256f07674bda
+DESCRIPTION:https://lagraviere.ch/evenement/hip-hop-live-23/
+LOCATION:La Gravière\, Genève
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TURBOFOIRE2000 Globale de l'Usine — Post Tenebras Rock
@@ -1159,6 +1173,13 @@ SUMMARY:Kalash Cri­mi­nel [FR] Rap hardcore / Trap / Drill x TCO Prod
 DTSTART;VALUE=DATE:20270403
 UID:138ce9bb-a4c7-5d12-8fd3-9a7d745e30b5
 DESCRIPTION:https://ptrnet.ch/evenement/kalash-criminel/
+LOCATION:Post Tenebras Rock (L'Usine)\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tex­tures [NL] Progressive metalcore — Post Tenebras Rock
+DTSTART;VALUE=DATE:20270508
+UID:b4ea92bc-d2a6-5b59-9c30-abcdcf1f83e3
+DESCRIPTION:https://ptrnet.ch/evenement/textures/
 LOCATION:Post Tenebras Rock (L'Usine)\, Genève
 END:VEVENT
 BEGIN:VEVENT
