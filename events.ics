@@ -335,20 +335,18 @@ DESCRIPTION:https://www.docks.ch/evenement/concerts/20271030/the-lottery-w
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Pleymo12.11.2027Unique date suisse — Docks
+DTSTART;VALUE=DATE:20271112
+UID:57081e6b-b3b4-5b76-8988-fd64daecf98f
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20271112/pleymo/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:LinLin25.11.2027 — Docks
 DTSTART;VALUE=DATE:20271125
 UID:b4e45ed7-29b9-50a4-9390-bf4a4b906122
 DESCRIPTION:https://www.docks.ch/evenement/concerts/20271125/linlin/
 LOCATION:Docks\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:THÉO JUICE AND THE SEXY MUSIC LIVE BAND (FR) + 7ÈME CIEL (CH) 
- — Le Romandie
-DTSTART;VALUE=DATE:20261203
-UID:6f7a50db-388c-5681-9a69-c4cc636b25b2
-DESCRIPTION:https://www.leromandie.ch/event/theo-juice-and-the-sexy-music-
- live-band-fr-support
-LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Les Urbaines 2026 - Vendredi — Le Romandie
@@ -490,6 +488,15 @@ DESCRIPTION:https://www.leromandie.ch/event/aymce-fr-support
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:THÉO JUICE AND THE SEXY MUSIC LIVE BAND (FR) + 7ÈME CIEL (CH) 
+ — Le Romandie
+DTSTART;VALUE=DATE:20261203
+UID:6f7a50db-388c-5681-9a69-c4cc636b25b2
+DESCRIPTION:https://www.leromandie.ch/event/theo-juice-and-the-sexy-music-
+ live-band-fr-support
+LOCATION:Le Romandie\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:LE GRAND REMPLACEMENT — Le Romandie
 DTSTART;VALUE=DATE:20261128
 UID:b8bb4f82-2327-560b-9205-96511346d75d
@@ -571,20 +578,6 @@ DTSTART;VALUE=DATE:20261106
 UID:1d5a380c-23cf-5cc5-a7d2-5e9ce4508642
 DESCRIPTION:https://www.leromandie.ch/event/utopia-x-not-like-us
 LOCATION:Le Romandie\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Grand Méchant Bal - Promo 2026 — Le Romandie
-DTSTART;VALUE=DATE:20261031
-UID:a80a7fdc-d8fe-5956-b9d0-bc58d5a3bf6b
-DESCRIPTION:https://www.leromandie.ch/event/grand-mechant-bal-promo-2026
-LOCATION:Le Romandie\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Studio — Folklor
-DTSTART;VALUE=DATE:20261203
-UID:dc072fc4-09e4-5b6e-8c77-c994f72eede3
-DESCRIPTION:https://www.folklor.club/events/
-LOCATION:Folklor\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Silvi Showcase — Folklor
@@ -804,7 +797,7 @@ LOCATION:Le Bout du Monde\, Vevey
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Les embarcadeuses — Le Bout du Monde
-DTSTART;VALUE=DATE:20261208
+DTSTART;VALUE=DATE:20261210
 UID:7795b01b-b5c6-51af-bdfc-bd3fa72de543
 DESCRIPTION:https://www.leboutdumonde.ch/evenements/les-embarcadeuses/
 LOCATION:Le Bout du Monde\, Vevey
@@ -852,14 +845,6 @@ UID:b09abb74-7b5f-5950-8bf8-154bb85cc10d
 DESCRIPTION:https://www.leboutdumonde.ch/evenements/ferme-le-31-12-et-le-0
  1-01/
 LOCATION:Le Bout du Monde\, Vevey
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:JÔ + LITTLE LION SOUND + DERRICK SOUND — Le Rez-Usine
-DTSTART;VALUE=DATE:20261203
-UID:9e37235c-e27e-530c-8119-358d48122870
-DESCRIPTION:https://rez-usine.ch/portfolio-item/03-12-26-jo-little-lion-so
- und-derrick-sound/
-LOCATION:Le Rez-Usine\, Genève
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:LE GRAND BAL : GUINGUETTE ET RACLETTE — Le Rez-Usine
@@ -974,13 +959,6 @@ UID:db417a98-d008-5709-a3ca-502885cdf1eb
 DESCRIPTION:https://rez-usine.ch/portfolio-item/17-03-27-saint-patrick-cel
  kilt-high-sea-looters-la-java-noire/
 LOCATION:Le Rez-Usine\, Genève
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:jeudi 12 . 03  Film 2 Swimming Pool — La Brèche
-DTSTART;VALUE=DATE:20261203
-UID:398cf64e-f3cd-536b-8954-efe2ea9b020c
-DESCRIPTION:https://www.la-breche.fun/events/03-12-2026
-LOCATION:La Brèche\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:vendredi 12 . 04  Hors-programme : Les Urbaines Daivu Manuel Franc
