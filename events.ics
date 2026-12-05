@@ -11,14 +11,6 @@ DESCRIPTION:https://www.docks.ch/evenement/expositions/20261104/exposition
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Lebanon Hanover+ Karl Kave & Durian04.12.2026 — Docks
-DTSTART;VALUE=DATE:20261204
-UID:b7cd30bc-1049-5598-9385-9f3df572f099
-DESCRIPTION:https://www.docks.ch/evenement/concerts/20261204/lebanon-hanov
- er-2/
-LOCATION:Docks\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Paris Paloma+ Pixie McCann05.12.2026 - Derniers billetsUnique date
   suisse — Docks
 DTSTART;VALUE=DATE:20261205
@@ -349,13 +341,6 @@ DESCRIPTION:https://www.docks.ch/evenement/concerts/20271125/linlin/
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Les Urbaines 2026 - Vendredi — Le Romandie
-DTSTART;VALUE=DATE:20261204
-UID:e5c1735d-3491-5f08-9610-2d3db4e24115
-DESCRIPTION:https://www.leromandie.ch/event/les-urbaines-2026-vendredi
-LOCATION:Le Romandie\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Les Urbaines 2026 - Samedi — Le Romandie
 DTSTART;VALUE=DATE:20261205
 UID:23ec2c8b-cb6f-5a07-9b59-4772911ac26c
@@ -488,6 +473,13 @@ DESCRIPTION:https://www.leromandie.ch/event/aymce-fr-support
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Les Urbaines 2026 - Vendredi — Le Romandie
+DTSTART;VALUE=DATE:20261204
+UID:e5c1735d-3491-5f08-9610-2d3db4e24115
+DESCRIPTION:https://www.leromandie.ch/event/les-urbaines-2026-vendredi
+LOCATION:Le Romandie\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:THÉO JUICE AND THE SEXY MUSIC LIVE BAND (FR) + 7ÈME CIEL (CH) 
  — Le Romandie
 DTSTART;VALUE=DATE:20261203
@@ -573,20 +565,6 @@ DESCRIPTION:https://www.leromandie.ch/event/vulves-assassines-fr-support
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:UTOPIA X NOT LIKE US — Le Romandie
-DTSTART;VALUE=DATE:20261106
-UID:1d5a380c-23cf-5cc5-a7d2-5e9ce4508642
-DESCRIPTION:https://www.leromandie.ch/event/utopia-x-not-like-us
-LOCATION:Le Romandie\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Silvi Showcase — Folklor
-DTSTART;VALUE=DATE:20261204
-UID:9582448f-4bc9-5551-bc83-3d3d9e3ce29a
-DESCRIPTION:https://www.folklor.club/events/
-LOCATION:Folklor\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:D.J.S. All Night Long — Folklor
 DTSTART;VALUE=DATE:20261205
 UID:1f8b2868-1b90-5db5-b8b1-71a53741645e
@@ -655,14 +633,6 @@ DTSTART;VALUE=DATE:20261226
 UID:7dfc55d8-3ce7-59c6-932d-966a08c2bfe8
 DESCRIPTION:https://www.folklor.club/events/
 LOCATION:Folklor\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:l’Alchimie du Rire Comedy club Stand up — Les Citrons Masqués
-DTSTART;VALUE=DATE:20261203
-UID:60ebe44c-cf58-54e8-8533-5152e23e060f
-DESCRIPTION:https://citronsmasques.ch/events/lalchimie-du-rire-comedy-club
- -stand-up/
-LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Brothers on the run//Verron Country folk rock — Les Citrons Masq
@@ -768,13 +738,6 @@ DESCRIPTION:https://citronsmasques.ch/events/bobs-not-dead/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Gaouta — Le Bout du Monde
-DTSTART;VALUE=DATE:20261204
-UID:b8ec82aa-2f5b-5829-95ca-66e38d3ba393
-DESCRIPTION:https://www.leboutdumonde.ch/evenements/gaouta/
-LOCATION:Le Bout du Monde\, Vevey
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Elliott Quiz — Le Bout du Monde
 DTSTART;VALUE=DATE:20261205
 UID:c2600814-b445-5eed-9b23-378da44730a1
@@ -845,14 +808,6 @@ UID:b09abb74-7b5f-5950-8bf8-154bb85cc10d
 DESCRIPTION:https://www.leboutdumonde.ch/evenements/ferme-le-31-12-et-le-0
  1-01/
 LOCATION:Le Bout du Monde\, Vevey
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:LE GRAND BAL : GUINGUETTE ET RACLETTE — Le Rez-Usine
-DTSTART;VALUE=DATE:20261204
-UID:750de363-db65-5561-8f90-a48c6f0a266f
-DESCRIPTION:https://rez-usine.ch/portfolio-item/04-12-26-le-grand-bal-guin
- guette-et-raclette/
-LOCATION:Le Rez-Usine\, Genève
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[ANNULÉ] CHARLÉLIE COUTURE — Le Rez-Usine
@@ -961,14 +916,6 @@ DESCRIPTION:https://rez-usine.ch/portfolio-item/17-03-27-saint-patrick-cel
 LOCATION:Le Rez-Usine\, Genève
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:vendredi 12 . 04  Hors-programme : Les Urbaines Daivu Manuel Franc
- isco — La Brèche
-DTSTART;VALUE=DATE:20261204
-UID:2d0601e8-fbe2-5d98-9055-5a4317227daa
-DESCRIPTION:https://www.la-breche.fun/events/04-12-2026
-LOCATION:La Brèche\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:samedi 12 . 05  Hors-Programme : Les Urbaines egoseed Yoah — La 
  Brèche
 DTSTART;VALUE=DATE:20261205
@@ -998,18 +945,18 @@ DESCRIPTION:https://www.la-breche.fun/events/20-01-2026
 LOCATION:La Brèche\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:mercredi 01 . 27  Detente Group Toni Caillou — La Brèche
+DTSTART;VALUE=DATE:20270127
+UID:ad28aef3-e832-53fe-87c6-2800d3681eb1
+DESCRIPTION:https://www.la-breche.fun/events/27-01-2027
+LOCATION:La Brèche\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:jeudi 02 . 11  Abel Ghekiere Suzan Peeters — La Brèche
 DTSTART;VALUE=DATE:20270211
 UID:a6d0d976-6336-531a-a985-086d82295f08
 DESCRIPTION:https://www.la-breche.fun/events/11-02-27
 LOCATION:La Brèche\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DJ BABATR — La Gravière
-DTSTART;VALUE=DATE:20261204
-UID:96cff159-8b65-511d-83b3-bd166e74ea59
-DESCRIPTION:https://lagraviere.ch/evenement/dj-babatr/
-LOCATION:La Gravière\, Genève
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:LA GRAVERIE — La Gravière
