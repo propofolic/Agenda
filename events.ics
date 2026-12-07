@@ -11,10 +11,10 @@ DESCRIPTION:https://www.docks.ch/evenement/expositions/20261104/exposition
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:CORY WONG& SPECIAL GUESTS08.12.2026 - Derniers billetsThe Fretboar
- d Odyssey — Docks
+SUMMARY:CORY WONG& SPECIAL GUESTS08.12.2026 - CompletThe Fretboard Odyssey
+  — Docks
 DTSTART;VALUE=DATE:20261208
-UID:9619b1f7-ac56-5c35-aee4-b71267397523
+UID:8ec3eb1d-c0ea-5a19-b8df-6cb0276b8c78
 DESCRIPTION:https://www.docks.ch/evenement/concerts/20261208/cory-wong/
 LOCATION:Docks\, Lausanne
 END:VEVENT
@@ -177,9 +177,9 @@ DESCRIPTION:https://www.docks.ch/evenement/concerts/20270311/loic-nottet/
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Kemmler12.03.2027Unique date suisse — Docks
+SUMMARY:Kemmler12.03.2027 - Derniers billetsUnique date suisse — Docks
 DTSTART;VALUE=DATE:20270312
-UID:d427c69f-b98a-54f3-a504-689f38c878a3
+UID:5eb3ed9e-08fb-56d1-8443-fa83a2f7ce92
 DESCRIPTION:https://www.docks.ch/evenement/concerts/20270312/kemmler/
 LOCATION:Docks\, Lausanne
 END:VEVENT
@@ -235,9 +235,9 @@ DESCRIPTION:https://www.docks.ch/evenement/concerts/20270402/french-79-2/
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:The Stranglers09.04.2027 — Docks
+SUMMARY:The Stranglers09.04.2027 - Derniers billets — Docks
 DTSTART;VALUE=DATE:20270409
-UID:1311e4c7-b371-5c60-94f4-20b787b2a01d
+UID:12416780-040e-54f7-89e3-05914e9e2009
 DESCRIPTION:https://www.docks.ch/evenement/concerts/20270409/the-strangler
  s-2/
 LOCATION:Docks\, Lausanne
@@ -613,13 +613,6 @@ DESCRIPTION:https://www.folklor.club/events/
 LOCATION:Folklor\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Zouk & Kompa Annulé Dance — Les Citrons Masqués
-DTSTART;VALUE=DATE:20261205
-UID:701e9679-69f3-5138-85cd-c52b7b314214
-DESCRIPTION:https://citronsmasques.ch/events/zouk-kompa-2/
-LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Psarades Folk balkanique — Les Citrons Masqués
 DTSTART;VALUE=DATE:20261211
 UID:c77b74da-86c8-5bae-a4a5-ad0f7175b549
@@ -896,6 +889,13 @@ SUMMARY:mercredi 01 . 27  Detente Group Toni Caillou — La Brèche
 DTSTART;VALUE=DATE:20270127
 UID:ad28aef3-e832-53fe-87c6-2800d3681eb1
 DESCRIPTION:https://www.la-breche.fun/events/27-01-2027
+LOCATION:La Brèche\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:mercredi 02 . 03  Able Noise Leoni Leoni — La Brèche
+DTSTART;VALUE=DATE:20270203
+UID:9a113740-d0f3-577f-bef3-a8da3bd7625a
+DESCRIPTION:https://www.la-breche.fun/events/03-02-2027
 LOCATION:La Brèche\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
