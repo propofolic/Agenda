@@ -436,9 +436,9 @@ DESCRIPTION:https://www.leromandie.ch/event/lushe-fr-support
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:SLIFT (FR) + SUPPORT — Le Romandie
+SUMMARY:SLIFT (FR) + HEEKA (FR) — Le Romandie
 DTSTART;VALUE=DATE:20270326
-UID:379c5adb-63c9-5f1f-a35b-24298834794d
+UID:87b765a0-8ed7-5d98-a5a4-e6e818ab94ee
 DESCRIPTION:https://www.leromandie.ch/event/slift-fr-support
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
@@ -613,6 +613,13 @@ DESCRIPTION:https://www.folklor.club/events/
 LOCATION:Folklor\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:NYE – Tribute to Studio 54 — Folklor
+DTSTART;VALUE=DATE:20261231
+UID:09a16a89-3a00-5e08-8d82-0854b3825765
+DESCRIPTION:https://www.folklor.club/events/
+LOCATION:Folklor\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Psarades Folk balkanique — Les Citrons Masqués
 DTSTART;VALUE=DATE:20261211
 UID:c77b74da-86c8-5bae-a4a5-ad0f7175b549
@@ -694,18 +701,26 @@ DESCRIPTION:https://citronsmasques.ch/events/chris-savourey-f-neverfall/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Dune Aurora(I) & Guest Fuzz/heavy rock — Les Citrons Masqués
+DTSTART;VALUE=DATE:20270206
+UID:8ee3bb3a-4dbe-5af1-9057-38bd758af09f
+DESCRIPTION:https://citronsmasques.ch/events/dune-aurorai-guest/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Phoïbos//AZRAL (Goa Psytrance Progressive Techno) — Les Citrons
+  Masqués
+DTSTART;VALUE=DATE:20270213
+UID:f84302cc-cbd9-5265-91cb-06f7d31d65fc
+DESCRIPTION:https://citronsmasques.ch/events/phoibos-azral/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Bob’s Not Dead! & Trash & Co Punk/Rock — Les Citrons Masqués
 DTSTART;VALUE=DATE:20270508
 UID:add89638-e6d2-5ad3-9014-4e5ab5b937b4
 DESCRIPTION:https://citronsmasques.ch/events/bobs-not-dead/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:l’empire du rire — Le Bout du Monde
-DTSTART;VALUE=DATE:20261207
-UID:41d5cdb0-b597-5290-b4ab-35a9eb113056
-DESCRIPTION:https://www.leboutdumonde.ch/evenements/lempire-du-rire-3/
-LOCATION:Le Bout du Monde\, Vevey
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:drink & draw — Le Bout du Monde
@@ -878,6 +893,13 @@ DESCRIPTION:https://www.la-breche.fun/events/17-12-26
 LOCATION:La Brèche\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:mardi 01 . 19  Hors-programme: impro Afterwork — La Brèche
+DTSTART;VALUE=DATE:20270119
+UID:12b30ef3-b3f2-5001-9b3c-24d4bdc369d5
+DESCRIPTION:https://www.la-breche.fun/events/19-01-2027
+LOCATION:La Brèche\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:mercredi 01 . 20  Ivy Knight TBC — La Brèche
 DTSTART;VALUE=DATE:20260120
 UID:1bd9cf44-bc95-5762-998e-0641a75ae3d1
@@ -903,6 +925,21 @@ SUMMARY:jeudi 02 . 11  Abel Ghekiere Suzan Peeters — La Brèche
 DTSTART;VALUE=DATE:20270211
 UID:a6d0d976-6336-531a-a985-086d82295f08
 DESCRIPTION:https://www.la-breche.fun/events/11-02-27
+LOCATION:La Brèche\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:mardi 02 . 16  Hors-programme : impro Afterwork — La Brèche
+DTSTART;VALUE=DATE:20270216
+UID:00a78355-d11c-5040-9a5c-136c356c45d1
+DESCRIPTION:https://www.la-breche.fun/events/16-02-2027
+LOCATION:La Brèche\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:mardi 02 . 23  Hors-programme : accueil Fracanaüm VENIR MENO Ense
+ mble Batida — La Brèche
+DTSTART;VALUE=DATE:20270223
+UID:a2b1c537-35c7-52fc-8bf2-d952f857aff4
+DESCRIPTION:https://www.la-breche.fun/events/23-02-2027
 LOCATION:La Brèche\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
@@ -959,6 +996,16 @@ SUMMARY:Edel­bass #7 Drum & Bass\, Dubstep — Post Tenebras Rock
 DTSTART;VALUE=DATE:20261212
 UID:45948dd4-450d-58e0-8340-fd7b850d36de
 DESCRIPTION:https://ptrnet.ch/evenement/edelbass-7/
+LOCATION:Post Tenebras Rock (L'Usine)\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lez’Arts Murailles Fes­ti­val 2027 Sludge / Stoner / Rock exp
+ érimental / Doom Norna [SE/CH] Sludge Six Months of Sun [CH] Stoner metal
+  DOR [CH] Rock expérimental / Progressif TERM [FR/CH] Post-Sludge — Pos
+ t Tenebras Rock
+DTSTART;VALUE=DATE:20270116
+UID:d495abad-d843-5b48-a175-a26398bd03c4
+DESCRIPTION:https://ptrnet.ch/evenement/lezarts-murailles-festival-2027/
 LOCATION:Post Tenebras Rock (L'Usine)\, Genève
 END:VEVENT
 BEGIN:VEVENT
@@ -1038,6 +1085,13 @@ SUMMARY:Kalash Cri­mi­nel [FR] Rap hardcore / Trap / Drill x TCO Prod
 DTSTART;VALUE=DATE:20270403
 UID:138ce9bb-a4c7-5d12-8fd3-9a7d745e30b5
 DESCRIPTION:https://ptrnet.ch/evenement/kalash-criminel/
+LOCATION:Post Tenebras Rock (L'Usine)\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:RnBoi [FR] RnB — Post Tenebras Rock
+DTSTART;VALUE=DATE:20270417
+UID:ee6a4448-c858-5edc-a93f-aee289bf98cd
+DESCRIPTION:https://ptrnet.ch/evenement/rnboi/
 LOCATION:Post Tenebras Rock (L'Usine)\, Genève
 END:VEVENT
 BEGIN:VEVENT
