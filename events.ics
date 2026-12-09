@@ -11,14 +11,6 @@ DESCRIPTION:https://www.docks.ch/evenement/expositions/20261104/exposition
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:CORY WONG& SPECIAL GUESTS08.12.2026 - CompletThe Fretboard Odyssey
-  — Docks
-DTSTART;VALUE=DATE:20261208
-UID:8ec3eb1d-c0ea-5a19-b8df-6cb0276b8c78
-DESCRIPTION:https://www.docks.ch/evenement/concerts/20261208/cory-wong/
-LOCATION:Docks\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:BEN plg+ Chien Bleu10.12.2026 - Complet — Docks
 DTSTART;VALUE=DATE:20261210
 UID:1ca9cc2f-3820-50d0-859b-2ce59a12d5dc
@@ -56,10 +48,10 @@ DESCRIPTION:https://www.docks.ch/evenement/concerts/20261216/alex-breahna/
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:The Black Silk Burlesque Show 2026+ AFTER DANS LE CAFÉ AVEC ROCK 
- ROCKET & MISS TRALALA19.12.202618 ans révolus — Docks
+SUMMARY:The Black Silk Burlesque Show 2026+ AFTER DANS LE CAFÉ AVEC Miss 
+ Tralala & Noryne Red19.12.202618 ans révolus — Docks
 DTSTART;VALUE=DATE:20261219
-UID:861481c2-4fd3-5349-9d02-2d64a0daf5a2
+UID:17140433-4b95-595c-a699-4d5e48ac8e13
 DESCRIPTION:https://www.docks.ch/evenement/evenements/20261219/the-black-s
  ilk-burlesque-show-2026/
 LOCATION:Docks\, Lausanne
@@ -304,6 +296,13 @@ DESCRIPTION:https://www.docks.ch/evenement/concerts/20270522/lambrini-girl
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:The Hellp17.06.2027Unique date suisse — Docks
+DTSTART;VALUE=DATE:20270617
+UID:7a930f22-6b17-551c-b934-a72dbb152803
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270617/the-hellp/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Iron & Wine23.06.2027Unique date suisse — Docks
 DTSTART;VALUE=DATE:20270623
 UID:86eb2ab0-f01a-51e1-bcc0-e1150ef694a2
@@ -330,6 +329,13 @@ SUMMARY:LinLin25.11.2027 — Docks
 DTSTART;VALUE=DATE:20271125
 UID:b4e45ed7-29b9-50a4-9390-bf4a4b906122
 DESCRIPTION:https://www.docks.ch/evenement/concerts/20271125/linlin/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ensemble!!!03.12.2027 — Docks
+DTSTART;VALUE=DATE:20271203
+UID:7cc5efed-fb2b-520c-8b95-07aa3abf13af
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20271203/ensemble/
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
@@ -723,13 +729,6 @@ DESCRIPTION:https://citronsmasques.ch/events/bobs-not-dead/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:drink & draw — Le Bout du Monde
-DTSTART;VALUE=DATE:20261208
-UID:47b7212c-79cb-52a9-98ad-fa3fd71651d4
-DESCRIPTION:https://www.leboutdumonde.ch/evenements/drink-draw-22/
-LOCATION:Le Bout du Monde\, Vevey
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Les embarcadeuses — Le Bout du Monde
 DTSTART;VALUE=DATE:20261210
 UID:7795b01b-b5c6-51af-bdfc-bd3fa72de543
@@ -877,13 +876,6 @@ UID:db417a98-d008-5709-a3ca-502885cdf1eb
 DESCRIPTION:https://rez-usine.ch/portfolio-item/17-03-27-saint-patrick-cel
  kilt-high-sea-looters-la-java-noire/
 LOCATION:Le Rez-Usine\, Genève
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:mardi 12 . 08  Hors-programme : impro Afterwork — La Brèche
-DTSTART;VALUE=DATE:20261208
-UID:095ba3b4-01f7-5bc9-b895-2895c4f013a5
-DESCRIPTION:https://www.la-breche.fun/events/08-12-2026
-LOCATION:La Brèche\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:jeudi 12 . 17  Great Area Junge Eko — La Brèche
