@@ -169,9 +169,10 @@ DESCRIPTION:https://www.docks.ch/evenement/concerts/20270311/loic-nottet/
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Kemmler12.03.2027 - Derniers billetsUnique date suisse — Docks
+SUMMARY:Kemmler+ Lena12.03.2027 - Derniers billetsUnique date suisse — D
+ ocks
 DTSTART;VALUE=DATE:20270312
-UID:5eb3ed9e-08fb-56d1-8443-fa83a2f7ce92
+UID:31ccda21-3ef4-59c4-8a5e-eea12e5d9b7b
 DESCRIPTION:https://www.docks.ch/evenement/concerts/20270312/kemmler/
 LOCATION:Docks\, Lausanne
 END:VEVENT
@@ -336,6 +337,13 @@ SUMMARY:Ensemble!!!03.12.2027 — Docks
 DTSTART;VALUE=DATE:20271203
 UID:7cc5efed-fb2b-520c-8b95-07aa3abf13af
 DESCRIPTION:https://www.docks.ch/evenement/concerts/20271203/ensemble/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Izïa08.12.2027Unique date suisse — Docks
+DTSTART;VALUE=DATE:20271208
+UID:f73828ce-be95-5775-baea-cc71177ab04d
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20271208/izia/
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
@@ -548,14 +556,6 @@ DESCRIPTION:https://www.leromandie.ch/event/kalika-fr-support
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:4311 Take Ovah X Fleurs de Pavé — Le Romandie
-DTSTART;VALUE=DATE:20261113
-UID:a559cd1b-b4d7-5c2e-b82c-cb5c2579146a
-DESCRIPTION:https://www.leromandie.ch/event/4311-take-ovah-x-fleurs-de-pav
- e
-LOCATION:Le Romandie\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Le b2b de Vintage Franky — Folklor
 DTSTART;VALUE=DATE:20261210
 UID:f0a8e66d-1cfc-52fb-baf6-3b992b2f2136
@@ -707,17 +707,18 @@ DESCRIPTION:https://citronsmasques.ch/events/chris-savourey-f-neverfall/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Dune Aurora(I) & Guest Fuzz/heavy rock — Les Citrons Masqués
+SUMMARY:Dune Aurora(I) & NevBorn Fuzz/heavy rock Métal progréssif — Le
+ s Citrons Masqués
 DTSTART;VALUE=DATE:20270206
-UID:8ee3bb3a-4dbe-5af1-9057-38bd758af09f
-DESCRIPTION:https://citronsmasques.ch/events/dune-aurorai-guest/
+UID:305e5d53-bb27-53bc-a711-430d405dc7a2
+DESCRIPTION:https://citronsmasques.ch/events/dune-aurora-i-nevborn/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Phoïbos//AZRAL (Goa Psytrance Progressive Techno) — Les Citrons
-  Masqués
+SUMMARY:Phoïbos AZRAL SCORPIOLOCO (Goa Psytrance Progressive Techno) — 
+ Les Citrons Masqués
 DTSTART;VALUE=DATE:20270213
-UID:f84302cc-cbd9-5265-91cb-06f7d31d65fc
+UID:57ebe190-0b61-562a-a9a7-3538debc6cef
 DESCRIPTION:https://citronsmasques.ch/events/phoibos-azral/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
@@ -932,6 +933,13 @@ SUMMARY:mardi 02 . 23  Hors-programme : accueil Fracanaüm VENIR MENO Ense
 DTSTART;VALUE=DATE:20270223
 UID:a2b1c537-35c7-52fc-8bf2-d952f857aff4
 DESCRIPTION:https://www.la-breche.fun/events/23-02-2027
+LOCATION:La Brèche\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:mercredi 02 . 24  Diagonale des Yeux Maurice Cobra — La Brèche
+DTSTART;VALUE=DATE:20270224
+UID:50536ba1-2c7a-513b-b207-970d93a31c80
+DESCRIPTION:https://www.la-breche.fun/events/24-02-2027
 LOCATION:La Brèche\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
