@@ -11,13 +11,6 @@ DESCRIPTION:https://www.docks.ch/evenement/expositions/20261104/exposition
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:BEN plg+ Chien Bleu10.12.2026 - Complet — Docks
-DTSTART;VALUE=DATE:20261210
-UID:1ca9cc2f-3820-50d0-859b-2ce59a12d5dc
-DESCRIPTION:https://www.docks.ch/evenement/concerts/20261210/ben-plg/
-LOCATION:Docks\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Ibeyi+ Léonie Barbot11.12.2026Unique date suisse — Docks
 DTSTART;VALUE=DATE:20261211
 UID:ecabeb0f-b93c-50d2-97f8-543c58d9eefd
@@ -33,9 +26,9 @@ DESCRIPTION:https://www.docks.ch/evenement/evenements/20261212/eluveitie-4
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Sébastien Tellier13.12.2026 - Complet — Docks
+SUMMARY:Sébastien Tellier+ Lady Gobelet13.12.2026 - Complet — Docks
 DTSTART;VALUE=DATE:20261213
-UID:84520fe5-23ae-5792-980f-3adb5859d2e6
+UID:24d5331a-496f-5955-96eb-4f64d14200f2
 DESCRIPTION:https://www.docks.ch/evenement/concerts/20261213/sebastien-tel
  lier-2/
 LOCATION:Docks\, Lausanne
@@ -319,6 +312,13 @@ DESCRIPTION:https://www.docks.ch/evenement/concerts/20271030/the-lottery-w
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:OVERKILL+ Forbidden + Kryn02.11.2027 — Docks
+DTSTART;VALUE=DATE:20271102
+UID:7addf494-5173-5915-99e4-9073c161bb27
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20271102/overkill/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Pleymo12.11.2027Unique date suisse — Docks
 DTSTART;VALUE=DATE:20271112
 UID:57081e6b-b3b4-5b76-8988-fd64daecf98f
@@ -345,15 +345,6 @@ DTSTART;VALUE=DATE:20271208
 UID:f73828ce-be95-5775-baea-cc71177ab04d
 DESCRIPTION:https://www.docks.ch/evenement/concerts/20271208/izia/
 LOCATION:Docks\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HUMUS & WINE : FÖLLAKZOID (CL) + COCON JAVEL (CH) + DEGUSTATION :
-  CATHERINE CRUCHON (CH) — Le Romandie
-DTSTART;VALUE=DATE:20261210
-UID:6f18c010-7152-5014-91d3-5886b57cf332
-DESCRIPTION:https://www.leromandie.ch/event/humus-wine-follakzoid-cl-suppo
- rt-degustation-catherine-cruchon-ch
-LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:COILGUNS (VERNISSAGE\, CH) + COLD TOUCH (CH) — Le Romandie
@@ -472,6 +463,15 @@ DESCRIPTION:https://www.leromandie.ch/event/aymce-fr-support
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:HUMUS & WINE : FÖLLAKZOID (CL) + COCON JAVEL (CH) + DEGUSTATION :
+  CATHERINE CRUCHON (CH) — Le Romandie
+DTSTART;VALUE=DATE:20261210
+UID:6f18c010-7152-5014-91d3-5886b57cf332
+DESCRIPTION:https://www.leromandie.ch/event/humus-wine-follakzoid-cl-suppo
+ rt-degustation-catherine-cruchon-ch
+LOCATION:Le Romandie\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Les Urbaines 2026 - Samedi — Le Romandie
 DTSTART;VALUE=DATE:20261205
 UID:23ec2c8b-cb6f-5a07-9b59-4772911ac26c
@@ -554,13 +554,6 @@ DTSTART;VALUE=DATE:20261114
 UID:ed3fc30f-1d00-5c7b-8c8c-a55a2352039f
 DESCRIPTION:https://www.leromandie.ch/event/kalika-fr-support
 LOCATION:Le Romandie\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Le b2b de Vintage Franky — Folklor
-DTSTART;VALUE=DATE:20261210
-UID:f0a8e66d-1cfc-52fb-baf6-3b992b2f2136
-DESCRIPTION:https://www.folklor.club/events/
-LOCATION:Folklor\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sight x Fantastic Friends — Folklor
@@ -723,18 +716,18 @@ DESCRIPTION:https://citronsmasques.ch/events/phoibos-azral/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Giufà (IT) Gipsy Rock\, Ska\, Punk — Les Citrons Masqués
+DTSTART;VALUE=DATE:20270218
+UID:05bf4cd8-b479-5b15-bf9f-5fde62058a82
+DESCRIPTION:https://citronsmasques.ch/events/giufa-it/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Bob’s Not Dead! & Trash & Co Punk/Rock — Les Citrons Masqués
 DTSTART;VALUE=DATE:20270508
 UID:add89638-e6d2-5ad3-9014-4e5ab5b937b4
 DESCRIPTION:https://citronsmasques.ch/events/bobs-not-dead/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Les embarcadeuses — Le Bout du Monde
-DTSTART;VALUE=DATE:20261210
-UID:7795b01b-b5c6-51af-bdfc-bd3fa72de543
-DESCRIPTION:https://www.leboutdumonde.ch/evenements/les-embarcadeuses/
-LOCATION:Le Bout du Monde\, Vevey
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:GODASSE — Le Bout du Monde
@@ -943,13 +936,6 @@ DESCRIPTION:https://www.la-breche.fun/events/24-02-2027
 LOCATION:La Brèche\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:LE CABARET B.E.T. — La Gravière
-DTSTART;VALUE=DATE:20261210
-UID:09dc8e35-8c91-58da-9875-99046ca79a83
-DESCRIPTION:https://lagraviere.ch/evenement/le-cabaret-b-e-t-6/
-LOCATION:La Gravière\, Genève
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:TOOLS OF RESISTANCE X ORPHIA — La Gravière
 DTSTART;VALUE=DATE:20261211
 UID:a243d82c-0473-5629-b38d-0bf6f82c6653
@@ -1045,9 +1031,10 @@ DESCRIPTION:https://ptrnet.ch/evenement/napalm-death-cfmd-2027/
 LOCATION:Post Tenebras Rock (L'Usine)\, Genève
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:The Ocean [DE] Métal progressif — Post Tenebras Rock
+SUMMARY:The Ocean [DE] Métal progressif A.A. Williams [UK] Post-metal / P
+ ost-classical — Post Tenebras Rock
 DTSTART;VALUE=DATE:20270212
-UID:e23c115a-7c20-5115-bc59-9a75cf8f0a3c
+UID:67971986-ef89-53eb-a30a-fe598eff376f
 DESCRIPTION:https://ptrnet.ch/evenement/the-ocean/
 LOCATION:Post Tenebras Rock (L'Usine)\, Genève
 END:VEVENT
