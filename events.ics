@@ -11,13 +11,6 @@ DESCRIPTION:https://www.docks.ch/evenement/expositions/20261104/exposition
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ibeyi+ Léonie Barbot11.12.2026Unique date suisse — Docks
-DTSTART;VALUE=DATE:20261211
-UID:ecabeb0f-b93c-50d2-97f8-543c58d9eefd
-DESCRIPTION:https://www.docks.ch/evenement/concerts/20261211/ibeyi-2/
-LOCATION:Docks\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Eluveitie+ PAIN + Wolfheart12.12.2026 - Complet — Docks
 DTSTART;VALUE=DATE:20261212
 UID:19874303-8918-5791-83a7-8c956bc6a611
@@ -556,13 +549,6 @@ DESCRIPTION:https://www.leromandie.ch/event/kalika-fr-support
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Sight x Fantastic Friends — Folklor
-DTSTART;VALUE=DATE:20261211
-UID:f874886e-53bf-5f90-8455-e9630909c166
-DESCRIPTION:https://www.folklor.club/events/
-LOCATION:Folklor\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Bliss x 10 Years Folklor — Folklor
 DTSTART;VALUE=DATE:20261212
 UID:b17eee72-1287-5bbb-9eb3-03dafd389bc7
@@ -617,13 +603,6 @@ DTSTART;VALUE=DATE:20261231
 UID:09a16a89-3a00-5e08-8d82-0854b3825765
 DESCRIPTION:https://www.folklor.club/events/
 LOCATION:Folklor\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Psarades Folk balkanique — Les Citrons Masqués
-DTSTART;VALUE=DATE:20261211
-UID:c77b74da-86c8-5bae-a4a5-ad0f7175b549
-DESCRIPTION:https://citronsmasques.ch/events/psarades/
-LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:JEWLY (F) Heavy Rock blues — Les Citrons Masqués
@@ -723,6 +702,20 @@ DESCRIPTION:https://citronsmasques.ch/events/giufa-it/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Cece Tripodo [it] Folk satyrique — Les Citrons Masqués
+DTSTART;VALUE=DATE:20270219
+UID:f8860aee-3f94-53c1-9b5e-7038199ddaf5
+DESCRIPTION:https://citronsmasques.ch/events/cece-tripodo-it/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Claude Bourbon Blues/Folk — Les Citrons Masqués
+DTSTART;VALUE=DATE:20270226
+UID:b8e0b55d-df36-55f8-91f6-314eb0b210b6
+DESCRIPTION:https://citronsmasques.ch/events/claude-bourbon-guest/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Bob’s Not Dead! & Trash & Co Punk/Rock — Les Citrons Masqués
 DTSTART;VALUE=DATE:20270508
 UID:add89638-e6d2-5ad3-9014-4e5ab5b937b4
@@ -772,14 +765,6 @@ UID:b09abb74-7b5f-5950-8bf8-154bb85cc10d
 DESCRIPTION:https://www.leboutdumonde.ch/evenements/ferme-le-31-12-et-le-0
  1-01/
 LOCATION:Le Bout du Monde\, Vevey
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:TURBOFOIRE 2000 : SOIRÉE DE SOUTIEN À L’USINE — Le Rez-Usine
-DTSTART;VALUE=DATE:20261211
-UID:7b9571a6-fa33-560f-8953-6b6387212c9f
-DESCRIPTION:https://rez-usine.ch/portfolio-item/11-12-26-turbofoire-2000-s
- oiree-de-soutien-a-lusine/
-LOCATION:Le Rez-Usine\, Genève
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:GHOSTFACE KILLAH — Le Rez-Usine
@@ -936,13 +921,6 @@ DESCRIPTION:https://www.la-breche.fun/events/24-02-2027
 LOCATION:La Brèche\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:TOOLS OF RESISTANCE X ORPHIA — La Gravière
-DTSTART;VALUE=DATE:20261211
-UID:a243d82c-0473-5629-b38d-0bf6f82c6653
-DESCRIPTION:https://lagraviere.ch/evenement/tools-of-resistance/
-LOCATION:La Gravière\, Genève
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:AMOR — La Gravière
 DTSTART;VALUE=DATE:20261212
 UID:4bfbf702-f81e-5920-b183-666564e87d01
@@ -964,18 +942,11 @@ DESCRIPTION:https://lagraviere.ch/evenement/la-graverie-de-noel/
 LOCATION:La Gravière\, Genève
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HIP HOP LIVE! — La Gravière
+SUMMARY:COMPLET // HIP HOP LIVE! — La Gravière
 DTSTART;VALUE=DATE:20270416
-UID:a9326336-afde-5078-a4de-256f07674bda
+UID:9a2e7cb3-3e0a-552a-a414-24f7fbadbd15
 DESCRIPTION:https://lagraviere.ch/evenement/hip-hop-live-23/
 LOCATION:La Gravière\, Genève
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:TURBOFOIRE2000 Globale de l'Usine — Post Tenebras Rock
-DTSTART;VALUE=DATE:20261211
-UID:583af278-5822-5b20-a56a-3156d2d70466
-DESCRIPTION:https://ptrnet.ch/evenement/turbofoire2000/
-LOCATION:Post Tenebras Rock (L'Usine)\, Genève
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Edel­bass #7 Drum & Bass\, Dubstep — Post Tenebras Rock
