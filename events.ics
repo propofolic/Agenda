@@ -11,14 +11,6 @@ DESCRIPTION:https://www.docks.ch/evenement/expositions/20261104/exposition
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Eluveitie+ PAIN + Wolfheart12.12.2026 - Complet — Docks
-DTSTART;VALUE=DATE:20261212
-UID:19874303-8918-5791-83a7-8c956bc6a611
-DESCRIPTION:https://www.docks.ch/evenement/evenements/20261212/eluveitie-4
- /
-LOCATION:Docks\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Sébastien Tellier+ Lady Gobelet13.12.2026 - Complet — Docks
 DTSTART;VALUE=DATE:20261213
 UID:24d5331a-496f-5955-96eb-4f64d14200f2
@@ -340,13 +332,6 @@ DESCRIPTION:https://www.docks.ch/evenement/concerts/20271208/izia/
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:COILGUNS (VERNISSAGE\, CH) + COLD TOUCH (CH) — Le Romandie
-DTSTART;VALUE=DATE:20261212
-UID:adb03e46-f472-5008-a89e-11305f0efe5c
-DESCRIPTION:https://www.leromandie.ch/event/coilguns-vernissage-ch-support
-LOCATION:Le Romandie\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:COILGUNS (VERNISSAGE\, CH) + SOUR SHOTS (CH) — Le Romandie
 DTSTART;VALUE=DATE:20261213
 UID:d5908572-aa95-579f-aec4-fff3a246664d
@@ -456,6 +441,13 @@ DESCRIPTION:https://www.leromandie.ch/event/aymce-fr-support
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:COILGUNS (VERNISSAGE\, CH) + COLD TOUCH (CH) — Le Romandie
+DTSTART;VALUE=DATE:20261212
+UID:adb03e46-f472-5008-a89e-11305f0efe5c
+DESCRIPTION:https://www.leromandie.ch/event/coilguns-vernissage-ch-support
+LOCATION:Le Romandie\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:HUMUS & WINE : FÖLLAKZOID (CL) + COCON JAVEL (CH) + DEGUSTATION :
   CATHERINE CRUCHON (CH) — Le Romandie
 DTSTART;VALUE=DATE:20261210
@@ -540,20 +532,6 @@ DTSTART;VALUE=DATE:20261119
 UID:69eff8df-c323-5b1a-b63a-929acd861787
 DESCRIPTION:https://www.leromandie.ch/event/etran-de-lair-ng-support
 LOCATION:Le Romandie\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:KALIKA (FR) + FANCY DOLCY (FR) — Le Romandie
-DTSTART;VALUE=DATE:20261114
-UID:ed3fc30f-1d00-5c7b-8c8c-a55a2352039f
-DESCRIPTION:https://www.leromandie.ch/event/kalika-fr-support
-LOCATION:Le Romandie\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bliss x 10 Years Folklor — Folklor
-DTSTART;VALUE=DATE:20261212
-UID:b17eee72-1287-5bbb-9eb3-03dafd389bc7
-DESCRIPTION:https://www.folklor.club/events/
-LOCATION:Folklor\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Jam’N’Folklor x Le Bal de Noël — Folklor
@@ -721,13 +699,6 @@ DTSTART;VALUE=DATE:20270508
 UID:add89638-e6d2-5ad3-9014-4e5ab5b937b4
 DESCRIPTION:https://citronsmasques.ch/events/bobs-not-dead/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:GODASSE — Le Bout du Monde
-DTSTART;VALUE=DATE:20261212
-UID:7be3f14d-545c-59b0-95a1-9dce1b7839a6
-DESCRIPTION:https://www.leboutdumonde.ch/evenements/godasse/
-LOCATION:Le Bout du Monde\, Vevey
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Soirée impro — Le Bout du Monde
@@ -921,13 +892,6 @@ DESCRIPTION:https://www.la-breche.fun/events/24-02-2027
 LOCATION:La Brèche\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:AMOR — La Gravière
-DTSTART;VALUE=DATE:20261212
-UID:4bfbf702-f81e-5920-b183-666564e87d01
-DESCRIPTION:https://lagraviere.ch/evenement/amor/
-LOCATION:La Gravière\, Genève
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:DERESTRICT — La Gravière
 DTSTART;VALUE=DATE:20261218
 UID:1836162a-547a-50d1-8714-6b370ff3f1c7
@@ -947,13 +911,6 @@ DTSTART;VALUE=DATE:20270416
 UID:9a2e7cb3-3e0a-552a-a414-24f7fbadbd15
 DESCRIPTION:https://lagraviere.ch/evenement/hip-hop-live-23/
 LOCATION:La Gravière\, Genève
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Edel­bass #7 Drum & Bass\, Dubstep — Post Tenebras Rock
-DTSTART;VALUE=DATE:20261212
-UID:45948dd4-450d-58e0-8340-fd7b850d36de
-DESCRIPTION:https://ptrnet.ch/evenement/edelbass-7/
-LOCATION:Post Tenebras Rock (L'Usine)\, Genève
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lez’Arts Murailles Fes­ti­val 2027 Sludge / Stoner / Rock exp
