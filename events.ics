@@ -11,14 +11,6 @@ DESCRIPTION:https://www.docks.ch/evenement/expositions/20261104/exposition
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Sébastien Tellier+ Lady Gobelet13.12.2026 - Complet — Docks
-DTSTART;VALUE=DATE:20261213
-UID:24d5331a-496f-5955-96eb-4f64d14200f2
-DESCRIPTION:https://www.docks.ch/evenement/concerts/20261213/sebastien-tel
- lier-2/
-LOCATION:Docks\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Alex BreahnaProxima16.12.2026Concert dans le Café — Docks
 DTSTART;VALUE=DATE:20261216
 UID:de00ba50-0f64-5f07-8ac7-539a5fc3a748
@@ -35,9 +27,18 @@ DESCRIPTION:https://www.docks.ch/evenement/evenements/20261219/the-black-s
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Marguerite16.01.2027 - Derniers billets — Docks
+SUMMARY:Exposition: Thelonica\, dix ans de Musiques à l’Aube14.01.2027 
+ - 27.02.2027Vernissage: jeudi 14 janvier\, dès 18h30 — Docks
+DTSTART;VALUE=DATE:20270114
+UID:56ff1d7b-5fe3-5c52-8e7a-07887fd4c30d
+DESCRIPTION:https://www.docks.ch/evenement/expositions/20270114/exposition
+ -thelonica-dix-ans-de-musiques-a-laube/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marguerite16.01.2027 - Complet — Docks
 DTSTART;VALUE=DATE:20270116
-UID:601d40a8-53af-5df5-9a98-fbd9377c034e
+UID:c61ebb0b-d922-5d6d-b1b8-f017be8a1151
 DESCRIPTION:https://www.docks.ch/evenement/concerts/20270116/marguerite/
 LOCATION:Docks\, Lausanne
 END:VEVENT
@@ -63,9 +64,10 @@ DESCRIPTION:https://www.docks.ch/evenement/concerts/20270128/parsimony/
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Jesse Welles03.02.2027Unique date suisse — Docks
+SUMMARY:Jesse WellesSans Première Partie03.02.2027Unique date suisse — 
+ Docks
 DTSTART;VALUE=DATE:20270203
-UID:94ecc5bc-92a4-56b6-bedb-2d68df00bbf1
+UID:cd49fa56-4494-5bab-a6e3-4de60e4bf5ac
 DESCRIPTION:https://www.docks.ch/evenement/concerts/20270203/jesse-welles/
 LOCATION:Docks\, Lausanne
 END:VEVENT
@@ -228,9 +230,10 @@ DESCRIPTION:https://www.docks.ch/evenement/concerts/20270415/meute-2/
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ministry+ Die Krupps17.04.2027Unique date suisse — Docks
+SUMMARY:Ministry+ Die Krupps17.04.2027 - Derniers billetsUnique date suiss
+ e — Docks
 DTSTART;VALUE=DATE:20270417
-UID:0bd0d988-3daa-5a49-a4fd-074a501da005
+UID:25bd661e-5df0-5634-90b3-b976e33d5981
 DESCRIPTION:https://www.docks.ch/evenement/concerts/20270417/ministry/
 LOCATION:Docks\, Lausanne
 END:VEVENT
@@ -267,9 +270,10 @@ DESCRIPTION:https://www.docks.ch/evenement/concerts/20270504/dragonforce-2
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Lambrini Girls+ TAQBIR22.05.2027Unique date suisse — Docks
+SUMMARY:Lambrini Girls+ TAQBIR22.05.2027 - Derniers billetsUnique date sui
+ sse — Docks
 DTSTART;VALUE=DATE:20270522
-UID:a0fa016d-9154-562f-9d21-8c2ac39aeb72
+UID:9eadf2e5-9d8d-57ab-aa2b-5439ed1654dd
 DESCRIPTION:https://www.docks.ch/evenement/concerts/20270522/lambrini-girl
  s/
 LOCATION:Docks\, Lausanne
@@ -332,14 +336,6 @@ DESCRIPTION:https://www.docks.ch/evenement/concerts/20271208/izia/
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:COILGUNS (VERNISSAGE\, CH) + SOUR SHOTS (CH) — Le Romandie
-DTSTART;VALUE=DATE:20261213
-UID:d5908572-aa95-579f-aec4-fff3a246664d
-DESCRIPTION:https://www.leromandie.ch/event/coilguns-vernissage2-ch-suppor
- t
-LOCATION:Le Romandie\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:TÄRA (IT/PS) + MANÉ (CH) — Le Romandie
 DTSTART;VALUE=DATE:20261217
 UID:0894efdb-4eb3-52f5-89a5-183e344ddc20
@@ -391,6 +387,15 @@ DESCRIPTION:https://www.leromandie.ch/event/creme-solaire-ch-support
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:LA·NUITT (VERNISSAGE\, CH) + OWELLE (CH) + AFTERSHOW : LAURIE! 
+ — Le Romandie
+DTSTART;VALUE=DATE:20270305
+UID:16a4a797-89a0-52eb-9ba9-b56961640a35
+DESCRIPTION:https://www.leromandie.ch/event/la-nuitt-vernissage-ch-owelle-
+ ch-aftershow-laurie
+LOCATION:Le Romandie\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:YOUSSEF SWATT'S (BE) + SUPPORT — Le Romandie
 DTSTART;VALUE=DATE:20270311
 UID:5e4dbdf2-51e7-599a-85bc-220530c7c38b
@@ -438,6 +443,14 @@ SUMMARY:AYMCE (FR) + SUPPORT — Le Romandie
 DTSTART;VALUE=DATE:20270414
 UID:1b2f9b3e-e8eb-512b-9acc-102b7d73b2d5
 DESCRIPTION:https://www.leromandie.ch/event/aymce-fr-support
+LOCATION:Le Romandie\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:COILGUNS (VERNISSAGE\, CH) + SOUR SHOTS (CH) — Le Romandie
+DTSTART;VALUE=DATE:20261213
+UID:d5908572-aa95-579f-aec4-fff3a246664d
+DESCRIPTION:https://www.leromandie.ch/event/coilguns-vernissage2-ch-suppor
+ t
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
@@ -527,13 +540,6 @@ DESCRIPTION:https://www.leromandie.ch/event/lakna-ch-support
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ETRAN DE L'AÏR (NG) + YALISCO (CH) — Le Romandie
-DTSTART;VALUE=DATE:20261119
-UID:69eff8df-c323-5b1a-b63a-929acd861787
-DESCRIPTION:https://www.leromandie.ch/event/etran-de-lair-ng-support
-LOCATION:Le Romandie\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Jam’N’Folklor x Le Bal de Noël — Folklor
 DTSTART;VALUE=DATE:20261217
 UID:bdcaef59-07ac-5252-b4c2-231cd4d7fb66
@@ -581,13 +587,6 @@ DTSTART;VALUE=DATE:20261231
 UID:09a16a89-3a00-5e08-8d82-0854b3825765
 DESCRIPTION:https://www.folklor.club/events/
 LOCATION:Folklor\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:JEWLY (F) Heavy Rock blues — Les Citrons Masqués
-DTSTART;VALUE=DATE:20261212
-UID:d7afac1d-99c4-58b9-82e8-1b1b725d064b
-DESCRIPTION:https://citronsmasques.ch/events/jewly-f/
-LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:NOVAJAM Jazz standars — Les Citrons Masqués
@@ -687,10 +686,26 @@ DESCRIPTION:https://citronsmasques.ch/events/cece-tripodo-it/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Les dériveur·euse·s & Lady in red Performance Poétique Musical
+ e — Les Citrons Masqués
+DTSTART;VALUE=DATE:20270220
+UID:e1f0483e-7850-5e7c-8bcc-7744bf3e6b7b
+DESCRIPTION:https://citronsmasques.ch/events/les-deriveur%c2%b7euse%c2%b7s
+ -lady-in-red/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Claude Bourbon Blues/Folk — Les Citrons Masqués
 DTSTART;VALUE=DATE:20270226
 UID:b8e0b55d-df36-55f8-91f6-314eb0b210b6
 DESCRIPTION:https://citronsmasques.ch/events/claude-bourbon-guest/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ernestine Mermet pop/jazz/metal — Les Citrons Masqués
+DTSTART;VALUE=DATE:20270312
+UID:0e7c2746-9db7-527c-93d9-9b0e3f878154
+DESCRIPTION:https://citronsmasques.ch/events/ernestine-mermet/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
@@ -853,6 +868,14 @@ SUMMARY:mercredi 01 . 27  Detente Group Toni Caillou — La Brèche
 DTSTART;VALUE=DATE:20270127
 UID:ad28aef3-e832-53fe-87c6-2800d3681eb1
 DESCRIPTION:https://www.la-breche.fun/events/27-01-2027
+LOCATION:La Brèche\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:samedi 01 . 30  Potion Magique (Breuvage de Distorsion) Shit & Shi
+ ne Gustave Retour Oscura Resistencia — La Brèche
+DTSTART;VALUE=DATE:20270130
+UID:95a02e21-1327-5d7d-864d-e45a5b36ff4f
+DESCRIPTION:https://www.la-breche.fun/events/30-01-2027
 LOCATION:La Brèche\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
