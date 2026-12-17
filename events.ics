@@ -11,13 +11,6 @@ DESCRIPTION:https://www.docks.ch/evenement/expositions/20261104/exposition
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Alex BreahnaProxima16.12.2026Concert dans le Café — Docks
-DTSTART;VALUE=DATE:20261216
-UID:de00ba50-0f64-5f07-8ac7-539a5fc3a748
-DESCRIPTION:https://www.docks.ch/evenement/concerts/20261216/alex-breahna/
-LOCATION:Docks\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:The Black Silk Burlesque Show 2026+ AFTER DANS LE CAFÉ AVEC Miss 
  Tralala & Noryne Red19.12.202618 ans révolus — Docks
 DTSTART;VALUE=DATE:20261219
@@ -207,9 +200,9 @@ DESCRIPTION:https://www.docks.ch/evenement/concerts/20270402/french-79-2/
 LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:The Stranglers09.04.2027 - Derniers billets — Docks
+SUMMARY:The Stranglers09.04.2027 - Complet — Docks
 DTSTART;VALUE=DATE:20270409
-UID:12416780-040e-54f7-89e3-05914e9e2009
+UID:decf7fd8-50b3-585c-a4d4-73f2915a10c9
 DESCRIPTION:https://www.docks.ch/evenement/concerts/20270409/the-strangler
  s-2/
 LOCATION:Docks\, Lausanne
@@ -450,6 +443,13 @@ SUMMARY:AYMCE (FR) + SUPPORT — Le Romandie
 DTSTART;VALUE=DATE:20270414
 UID:1b2f9b3e-e8eb-512b-9acc-102b7d73b2d5
 DESCRIPTION:https://www.leromandie.ch/event/aymce-fr-support
+LOCATION:Le Romandie\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CHANGELINE (FR) + SUPPORT — Le Romandie
+DTSTART;VALUE=DATE:20270429
+UID:cf8e3939-0e50-5cd3-ac27-63432544dad0
+DESCRIPTION:https://www.leromandie.ch/event/changeline-fr-support
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
