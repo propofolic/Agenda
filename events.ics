@@ -2,11 +2,320 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Agenda Concerts Romandie//mxm.dk//
 BEGIN:VEVENT
-SUMMARY:ParaDykes Club — Le Romandie
-DTSTART;VALUE=DATE:20261219
-UID:079bb933-ee5c-59f0-9dbd-359668e23d17
-DESCRIPTION:https://www.leromandie.ch/event/paradykes-club4
-LOCATION:Le Romandie\, Lausanne
+SUMMARY:Exposition: Thelonica\, dix ans de Musiques à l’Aube14.01.2027 
+ - 27.02.2027Vernissage: jeudi 14 janvier\, dès 18h30 — Docks
+DTSTART;VALUE=DATE:20270114
+UID:56ff1d7b-5fe3-5c52-8e7a-07887fd4c30d
+DESCRIPTION:https://www.docks.ch/evenement/expositions/20270114/exposition
+ -thelonica-dix-ans-de-musiques-a-laube/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marguerite16.01.2027 - Complet — Docks
+DTSTART;VALUE=DATE:20270116
+UID:c61ebb0b-d922-5d6d-b1b8-f017be8a1151
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270116/marguerite/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Altın Gün24.01.2027 — Docks
+DTSTART;VALUE=DATE:20270124
+UID:666cbd4d-9766-531d-a361-f1dd7d913eed
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270124/altin-gun-2/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MillaCONCERT RELAX26.01.2027 — Docks
+DTSTART;VALUE=DATE:20270126
+UID:35c395d4-ea65-5319-8a44-89cb60c947e6
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270126/milla/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ParsimonyProxima28.01.2027Concert dans le Café — Docks
+DTSTART;VALUE=DATE:20270128
+UID:d7833307-7d90-5a25-8db3-fc9d186ca93b
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270128/parsimony/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jesse WellesSans Première Partie03.02.2027Unique date suisse — 
+ Docks
+DTSTART;VALUE=DATE:20270203
+UID:cd49fa56-4494-5bab-a6e3-4de60e4bf5ac
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270203/jesse-welles/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Laibach13.02.2027SANS PREMIÈRE PARTIE — Docks
+DTSTART;VALUE=DATE:20270213
+UID:b37f362b-327b-5035-a6ce-678d2a6e9e58
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270213/laibach-4/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:YEИDRY16.02.2027Unique date suisse — Docks
+DTSTART;VALUE=DATE:20270216
+UID:1d34a57c-b418-56b4-98cc-d35179eb4eac
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270216/ye%d0%b8dry/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:EIHWAR+ hindarfjäll17.02.2027Witches & Vikings — Docks
+DTSTART;VALUE=DATE:20270217
+UID:1cd53b32-5973-5bae-8a45-9cc24ae72e68
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270217/eihwar/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cage the Elephant+ Villanelle18.02.2027 - CompletUnique date suiss
+ e — Docks
+DTSTART;VALUE=DATE:20270218
+UID:c94d79fc-776f-5d4c-ab6c-76b3a8b1e223
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270218/cage-the-elep
+ hant/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Los Bitchos & friends24.02.2027Unique date suisse — Docks
+DTSTART;VALUE=DATE:20270224
+UID:3be2bf27-8251-5246-ad7d-9622f66d3ac6
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270224/los-bitchos-f
+ riends/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cult of Luna+ Bruit ≤ + Youth Code26.02.2027Unique date suisse 
+ — Docks
+DTSTART;VALUE=DATE:20270226
+UID:fea2d021-c3bc-530d-ba8d-6cc02f91089a
+DESCRIPTION:https://www.docks.ch/evenement/evenements/20270226/cult-of-lun
+ a-2/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Acid ArabLive27.02.2027Unique date suisse — Docks
+DTSTART;VALUE=DATE:20270227
+UID:6a64675e-be51-5c6c-9a2d-90b867c2e8ef
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270227/acid-arab/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Léman+ Heroe05.03.2027 — Docks
+DTSTART;VALUE=DATE:20270305
+UID:3632b06c-8d1f-51fe-8a3a-a644506551e0
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270305/leman/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Royal Blood+ Last Train06.03.2027 - CompletUnique date suisse — 
+ Docks
+DTSTART;VALUE=DATE:20270306
+UID:22ad256a-14a6-553f-b2e1-0174aa350539
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270306/royal-blood-2
+ /
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Loïc Nottet11.03.2027 - Complet — Docks
+DTSTART;VALUE=DATE:20270311
+UID:3678cc38-8fc1-55b4-a3c3-7f1384a5916f
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270311/loic-nottet/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kemmler+ Lena12.03.2027 - CompletUnique date suisse — Docks
+DTSTART;VALUE=DATE:20270312
+UID:be7218f1-8ca7-5c85-a38e-94b1f4d8d0dd
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270312/kemmler/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pomme13.03.2027 - Complet — Docks
+DTSTART;VALUE=DATE:20270313
+UID:dc1d0d07-8263-51d3-9214-0b0430daac44
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270313/pomme-3/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Isaac Delusion17.03.2027Unique date suisse — Docks
+DTSTART;VALUE=DATE:20270317
+UID:81df3541-ce41-56aa-b94b-71946b49f674
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270317/isaac-delusio
+ n-3/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:KMFDM+ Lamashtu18.03.2027 — Docks
+DTSTART;VALUE=DATE:20270318
+UID:b4066dac-ea84-5969-afc9-a9f5a7cb9b0a
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270318/kmfdm/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nuit Incolore19.03.2027Unique date suisse — Docks
+DTSTART;VALUE=DATE:20270319
+UID:1bc9373b-c5bf-5f4f-a7c3-7717c869c6ef
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270319/nuit-incolore
+ -2/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mastodon+ Monolord24.03.2027Unique date suisse — Docks
+DTSTART;VALUE=DATE:20270324
+UID:53a5f989-01fc-5855-9f2f-883cbc5293ee
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270324/mastodon/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:aupinard25.03.2027 — Docks
+DTSTART;VALUE=DATE:20270325
+UID:e67a03e2-b004-5b99-b1c1-a78619656931
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270325/aupinard/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:French 7902.04.2027Unique date suisse — Docks
+DTSTART;VALUE=DATE:20270402
+UID:2b75c41f-7cc3-57b9-8a60-a0d8eac54dea
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270402/french-79-2/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Stranglers09.04.2027 - Complet — Docks
+DTSTART;VALUE=DATE:20270409
+UID:decf7fd8-50b3-585c-a4d4-73f2915a10c9
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270409/the-strangler
+ s-2/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Zélie10.04.2027 — Docks
+DTSTART;VALUE=DATE:20270410
+UID:8c604044-e343-5fdc-8106-b2bb69c66260
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270410/zelie/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Meute15.04.2027Unique date suisse — Docks
+DTSTART;VALUE=DATE:20270415
+UID:fdd7e7a8-ae04-51e2-9c60-46eabe941b0c
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270415/meute-2/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ministry+ Die Krupps17.04.2027 - Derniers billetsUnique date suiss
+ e — Docks
+DTSTART;VALUE=DATE:20270417
+UID:25bd661e-5df0-5634-90b3-b976e33d5981
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270417/ministry/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Metallikids25.04.2027SPECTACLE FAMILIAL — Docks
+DTSTART;VALUE=DATE:20270425
+UID:2a61e042-a091-5500-b2d3-121d1bf97318
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270425/metallikids/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:RODRIGO Y GABRIELA29.04.2027 - Derniers billetsUnique date suisse 
+ — Docks
+DTSTART;VALUE=DATE:20270429
+UID:0b0a6fb1-5b37-5551-854d-be3d207b788f
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270429/rodrigo-y-gab
+ riela-3/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Oh Wonder01.05.2027Unique date suisse — Docks
+DTSTART;VALUE=DATE:20270501
+UID:9e9aa89c-d5f9-58a6-a630-8b3857480b4d
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270501/oh-wonder-2/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DragonForce+ Visions of Atlantis + Wings of Steel04.05.2027 — Do
+ cks
+DTSTART;VALUE=DATE:20270504
+UID:d0df918e-f28c-5320-9ab5-72dfd8baf84f
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270504/dragonforce-2
+ /
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lambrini Girls+ TAQBIR22.05.2027 - Derniers billetsUnique date sui
+ sse — Docks
+DTSTART;VALUE=DATE:20270522
+UID:9eadf2e5-9d8d-57ab-aa2b-5439ed1654dd
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270522/lambrini-girl
+ s/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Hellp17.06.2027Unique date suisse — Docks
+DTSTART;VALUE=DATE:20270617
+UID:7a930f22-6b17-551c-b934-a72dbb152803
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270617/the-hellp/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Iron & Wine23.06.2027Unique date suisse — Docks
+DTSTART;VALUE=DATE:20270623
+UID:86eb2ab0-f01a-51e1-bcc0-e1150ef694a2
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20270623/iron-wine/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Lottery Winners30.10.2027 — Docks
+DTSTART;VALUE=DATE:20271030
+UID:9226d52b-6df9-5883-b916-9cf74c6ec810
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20271030/the-lottery-w
+ inners/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:OVERKILL+ Forbidden + Kryn02.11.2027 — Docks
+DTSTART;VALUE=DATE:20271102
+UID:7addf494-5173-5915-99e4-9073c161bb27
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20271102/overkill/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pleymo12.11.2027Unique date suisse — Docks
+DTSTART;VALUE=DATE:20271112
+UID:57081e6b-b3b4-5b76-8988-fd64daecf98f
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20271112/pleymo/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LinLin25.11.2027 — Docks
+DTSTART;VALUE=DATE:20271125
+UID:b4e45ed7-29b9-50a4-9390-bf4a4b906122
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20271125/linlin/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bon Entendeur02.12.2027Unique date suisse — Docks
+DTSTART;VALUE=DATE:20271202
+UID:a9bd7f02-54f4-54df-ac85-2191abf883c2
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20271202/bon-entendeur
+ -2/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ensemble!!!03.12.2027 — Docks
+DTSTART;VALUE=DATE:20271203
+UID:7cc5efed-fb2b-520c-8b95-07aa3abf13af
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20271203/ensemble/
+LOCATION:Docks\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Izïa08.12.2027Unique date suisse — Docks
+DTSTART;VALUE=DATE:20271208
+UID:f73828ce-be95-5775-baea-cc71177ab04d
+DESCRIPTION:https://www.docks.ch/evenement/concerts/20271208/izia/
+LOCATION:Docks\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TOTALLY HIGH (CH) + AFTERSHOW : La boum du 36 par 36funkybridge an
@@ -111,6 +420,13 @@ DESCRIPTION:https://www.leromandie.ch/event/changeline-fr-support
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:ParaDykes Club — Le Romandie
+DTSTART;VALUE=DATE:20261219
+UID:079bb933-ee5c-59f0-9dbd-359668e23d17
+DESCRIPTION:https://www.leromandie.ch/event/paradykes-club4
+LOCATION:Le Romandie\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:LE TEUF DE PIOTR ET LA RUSE (CH\, VERNISSAGE) + GLAASCATS (CH) + A
  FTERSHOW : TRQER B2B REBELCA + GARANCINA + YANNECK — Le Romandie
 DTSTART;VALUE=DATE:20261218
@@ -197,18 +513,39 @@ DESCRIPTION:https://www.leromandie.ch/event/on-stage-namir-faustine
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:SUPERPOZE (FR) + LEONORE BRUNNER (CH) — Le Romandie
-DTSTART;VALUE=DATE:20261125
-UID:c1a20abe-8de6-5ffa-93b9-2da5a187bc34
-DESCRIPTION:https://www.leromandie.ch/event/superpoze-fr-support
-LOCATION:Le Romandie\, Lausanne
+SUMMARY:After Lokal — Folklor
+DTSTART;VALUE=DATE:20261224
+UID:dcd70081-5a69-555e-9542-713d436e9192
+DESCRIPTION:https://www.folklor.club/events/
+LOCATION:Folklor\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:NOVAJAM Jazz standars — Les Citrons Masqués
-DTSTART;VALUE=DATE:20261218
-UID:f1626690-5b56-529e-869e-18cbe11e4b0d
-DESCRIPTION:https://citronsmasques.ch/events/novajam-2/
-LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+SUMMARY:Liquid Dimensions XMAS EDITION — Folklor
+DTSTART;VALUE=DATE:20261225
+UID:e64d7e1e-d3d0-5a6d-90ee-320ca00810e2
+DESCRIPTION:https://www.folklor.club/events/
+LOCATION:Folklor\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Groove & Juicy — Folklor
+DTSTART;VALUE=DATE:20261226
+UID:7dfc55d8-3ce7-59c6-932d-966a08c2bfe8
+DESCRIPTION:https://www.folklor.club/events/
+LOCATION:Folklor\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NYE – Tribute to Studio 54 — Folklor
+DTSTART;VALUE=DATE:20261231
+UID:09a16a89-3a00-5e08-8d82-0854b3825765
+DESCRIPTION:https://www.folklor.club/events/
+LOCATION:Folklor\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Disco Fantasy — Folklor
+DTSTART;VALUE=DATE:20270101
+UID:ac91398b-40d4-52f4-8bd8-277934f5c011
+DESCRIPTION:https://www.folklor.club/events/
+LOCATION:Folklor\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lord Bishop Rocks//DÏRT BÖUND Hendrixian Motör Funk — Les Cit
@@ -354,6 +691,167 @@ DESCRIPTION:https://citronsmasques.ch/events/bobs-not-dead/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Soupe populaire — Le Bout du Monde
+DTSTART;VALUE=DATE:20261224
+UID:3ec7d339-fd6d-5c87-b67d-0159c2b9cae3
+DESCRIPTION:https://www.leboutdumonde.ch/evenements/soupe-populaire-5/
+LOCATION:Le Bout du Monde\, Vevey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:la Graille — Le Bout du Monde
+DTSTART;VALUE=DATE:20261227
+UID:39a154fa-e1a7-5ade-ae92-2e4465d1ee18
+DESCRIPTION:https://www.leboutdumonde.ch/evenements/la-graille-21/
+LOCATION:Le Bout du Monde\, Vevey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fermé le 31.12 et le 01.01 — Le Bout du Monde
+DTSTART;VALUE=DATE:20270101
+UID:b09abb74-7b5f-5950-8bf8-154bb85cc10d
+DESCRIPTION:https://www.leboutdumonde.ch/evenements/ferme-le-31-12-et-le-0
+ 1-01/
+LOCATION:Le Bout du Monde\, Vevey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Drink&Draw — Le Bout du Monde
+DTSTART;VALUE=DATE:20270105
+UID:8d8bf648-d633-5c26-9eff-f023edfab925
+DESCRIPTION:https://www.leboutdumonde.ch/evenements/drinkdraw-15/
+LOCATION:Le Bout du Monde\, Vevey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:3Rd — Le Bout du Monde
+DTSTART;VALUE=DATE:20270108
+UID:273daa39-0170-5634-926f-1d4e8b7e63fe
+DESCRIPTION:https://www.leboutdumonde.ch/evenements/3rd/
+LOCATION:Le Bout du Monde\, Vevey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:L’Empire du rire — Le Bout du Monde
+DTSTART;VALUE=DATE:20270111
+UID:3fa42304-6a35-5812-acc6-9de6767e3237
+DESCRIPTION:https://www.leboutdumonde.ch/evenements/lempire-du-rire-4/
+LOCATION:Le Bout du Monde\, Vevey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Session folk avec les Embarcadeuses — Le Bout du Monde
+DTSTART;VALUE=DATE:20270114
+UID:9c4ba4df-1ee8-55a3-a436-d919898afd7f
+DESCRIPTION:https://www.leboutdumonde.ch/evenements/session-folk-avec-les-
+ embarcadeuses-4/
+LOCATION:Le Bout du Monde\, Vevey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:After des Chorégraphiques — Le Bout du Monde
+DTSTART;VALUE=DATE:20270115
+UID:d03b3f52-ed5c-5f4f-87eb-1f4fc05e7246
+DESCRIPTION:https://www.leboutdumonde.ch/evenements/after-des-choregraphiq
+ ues/
+LOCATION:Le Bout du Monde\, Vevey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Le Sérail — Le Bout du Monde
+DTSTART;VALUE=DATE:20270116
+UID:e92b1800-8978-5f6d-8b1a-4e7ddf84ae43
+DESCRIPTION:https://www.leboutdumonde.ch/evenements/le-serail/
+LOCATION:Le Bout du Monde\, Vevey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Drink&Draw — Le Bout du Monde
+DTSTART;VALUE=DATE:20270119
+UID:f1a3dd62-d347-57e8-9afd-5b72f636dbb4
+DESCRIPTION:https://www.leboutdumonde.ch/evenements/drinkdraw-16/
+LOCATION:Le Bout du Monde\, Vevey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Titres — Le Bout du Monde
+DTSTART;VALUE=DATE:20270121
+UID:04863876-a4bf-56ad-a54d-0c405e216c4a
+DESCRIPTION:https://www.leboutdumonde.ch/evenements/titres/
+LOCATION:Le Bout du Monde\, Vevey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DISCO DE NOËL — Le Rez-Usine
+DTSTART;VALUE=DATE:20261224
+UID:e69bd238-c97a-57dc-a82a-3645198956c6
+DESCRIPTION:https://rez-usine.ch/portfolio-item/24-12-26-disco-de-noel/
+LOCATION:Le Rez-Usine\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[REZ-ZOO-DOUZE] NYE: SIAMO 7U77I 2027 — Le Rez-Usine
+DTSTART;VALUE=DATE:20261231
+UID:711e559b-9da9-5622-a669-e3510f26d15e
+DESCRIPTION:https://rez-usine.ch/portfolio-item/31-12-26-rez-zoo-douze-nye
+ -siamo-7u77i-2027/
+LOCATION:Le Rez-Usine\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:GOULAMAS’K + 8°6 CREW + SKARFACE + SIXYKA — Le Rez-Usine
+DTSTART;VALUE=DATE:20270129
+UID:eee4ac25-c7f2-52bc-a726-594af4f98b4f
+DESCRIPTION:https://rez-usine.ch/portfolio-item/29-01-26-goulamask-86-crew
+ -skarface-sixyka/
+LOCATION:Le Rez-Usine\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ZED — Le Rez-Usine
+DTSTART;VALUE=DATE:20270205
+UID:88cd97b3-af42-5d64-a377-11031d04c3fb
+DESCRIPTION:https://rez-usine.ch/portfolio-item/05-02-27-zed/
+LOCATION:Le Rez-Usine\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:RICHIE CAMPBELL — Le Rez-Usine
+DTSTART;VALUE=DATE:20270206
+UID:a458c4d3-ab76-5929-ae85-b4db0ffb8d83
+DESCRIPTION:https://rez-usine.ch/portfolio-item/06-02-27-richie-campbell/
+LOCATION:Le Rez-Usine\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PASSI — Le Rez-Usine
+DTSTART;VALUE=DATE:20270213
+UID:25b35751-2769-547c-a9f7-c48a125842e5
+DESCRIPTION:https://rez-usine.ch/portfolio-item/13-02-27-passi/
+LOCATION:Le Rez-Usine\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:JOHNNY JANE — Le Rez-Usine
+DTSTART;VALUE=DATE:20270305
+UID:126df6fa-503d-5fb7-92ca-3e6cfaffe41d
+DESCRIPTION:https://rez-usine.ch/portfolio-item/05-03-27-johnny-jane/
+LOCATION:Le Rez-Usine\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SAINT-PATRICK: CELKILT + HIGH SEA LOOTERS + LA JAVA NOIRE — Le R
+ ez-Usine
+DTSTART;VALUE=DATE:20270317
+UID:db417a98-d008-5709-a3ca-502885cdf1eb
+DESCRIPTION:https://rez-usine.ch/portfolio-item/17-03-27-saint-patrick-cel
+ kilt-high-sea-looters-la-java-noire/
+LOCATION:Le Rez-Usine\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[REPORTÉ] JAZZY BAZZ — Le Rez-Usine
+DTSTART;VALUE=DATE:20270408
+UID:fcfa59f9-f57f-5e11-9a3f-2d84e5cc9806
+DESCRIPTION:https://rez-usine.ch/portfolio-item/17-10-26-jazzy-bazz/
+LOCATION:Le Rez-Usine\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LUIZA — Le Rez-Usine
+DTSTART;VALUE=DATE:20270416
+UID:f0b5a368-d11d-5402-9f04-d4ba1035cf22
+DESCRIPTION:https://rez-usine.ch/portfolio-item/16-04-27-luiza/
+LOCATION:Le Rez-Usine\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ASININE — Le Rez-Usine
+DTSTART;VALUE=DATE:20270429
+UID:d0573e7e-d2eb-5d88-a593-1722297f0df8
+DESCRIPTION:https://rez-usine.ch/portfolio-item/29-04-27-asinine/
+LOCATION:Le Rez-Usine\, Genève
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:mardi 01 . 19  Hors-programme: impro Afterwork — La Brèche
 DTSTART;VALUE=DATE:20270119
 UID:12b30ef3-b3f2-5001-9b3c-24d4bdc369d5
@@ -417,5 +915,165 @@ DTSTART;VALUE=DATE:20270224
 UID:50536ba1-2c7a-513b-b207-970d93a31c80
 DESCRIPTION:https://www.la-breche.fun/events/24-02-2027
 LOCATION:La Brèche\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LA GRAVERIE DE NOËL — La Gravière
+DTSTART;VALUE=DATE:20261226
+UID:22086672-adcd-5fa4-8f73-b5ed1e43ed2f
+DESCRIPTION:https://lagraviere.ch/evenement/la-graverie-de-noel/
+LOCATION:La Gravière\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:GECA X LIVE! — La Gravière
+DTSTART;VALUE=DATE:20270114
+UID:fe922af4-757a-5b43-b265-ec043c3e1f6c
+DESCRIPTION:https://lagraviere.ch/evenement/geca-x-live-2/
+LOCATION:La Gravière\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:COMPLET // HIP HOP LIVE! — La Gravière
+DTSTART;VALUE=DATE:20270416
+UID:9a2e7cb3-3e0a-552a-a414-24f7fbadbd15
+DESCRIPTION:https://lagraviere.ch/evenement/hip-hop-live-23/
+LOCATION:La Gravière\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lez’Arts Murailles Fes­ti­val 2027 Sludge / Stoner / Rock exp
+ érimental / Doom Norna [SE/CH] Sludge Six Months of Sun [CH] Stoner metal
+  DOR [CH] Rock expérimental / Progressif TERM [FR/CH] Post-Sludge — Pos
+ t Tenebras Rock
+DTSTART;VALUE=DATE:20270116
+UID:d495abad-d843-5b48-a175-a26398bd03c4
+DESCRIPTION:https://ptrnet.ch/evenement/lezarts-murailles-festival-2027/
+LOCATION:Post Tenebras Rock (L'Usine)\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ancient King­doms by Liquid Dimensions Psytrance — Post Tenebra
+ s Rock
+DTSTART;VALUE=DATE:20270123
+UID:234be8a1-42d0-54b5-9e53-24a4caa36184
+DESCRIPTION:https://ptrnet.ch/evenement/ancient-kingdoms-by-liquid-dimensi
+ ons/
+LOCATION:Post Tenebras Rock (L'Usine)\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:OBSCURA // Shred Fest 2027 [DE] Metal progressif Pestilence [NL] 
+ Death metal Cryptic Shift [UK] Thrash Death Thus [DK] Metal progressif DVR
+ K [FR] Deathcore / Nu metal — Post Tenebras Rock
+DTSTART;VALUE=DATE:20270130
+UID:ddf552ec-27d9-5576-b212-72f8a171e1a6
+DESCRIPTION:https://ptrnet.ch/evenement/obscura/
+LOCATION:Post Tenebras Rock (L'Usine)\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Legen­da­ry Pink Dots [UK] Experimental rock Béatrice Graf
+  [CH] — Post Tenebras Rock
+DTSTART;VALUE=DATE:20270203
+UID:7187f3e8-6c5d-5612-a293-58b25fb9d71a
+DESCRIPTION:https://ptrnet.ch/evenement/the-legendary-pink-dots/
+LOCATION:Post Tenebras Rock (L'Usine)\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Napalm Death (CFMD 2027) [UK] Grindcore/Death Metal Misery Index 
+ [US] Deathgrind Author & Punisher [US] Indus / Drone / Doom / Noise Habak 
+ [MX] Crust / Hardcore / Post-Rock / Punk Piece [DE] Stoner / Sludge / Doom
+  Metal — Post Tenebras Rock
+DTSTART;VALUE=DATE:20270209
+UID:e1d48bf6-40d4-5837-b06c-b527545db6f1
+DESCRIPTION:https://ptrnet.ch/evenement/napalm-death-cfmd-2027/
+LOCATION:Post Tenebras Rock (L'Usine)\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Ocean [DE] Métal progressif A.A. Williams [UK] Post-metal / P
+ ost-classical — Post Tenebras Rock
+DTSTART;VALUE=DATE:20270212
+UID:67971986-ef89-53eb-a30a-fe598eff376f
+DESCRIPTION:https://ptrnet.ch/evenement/the-ocean/
+LOCATION:Post Tenebras Rock (L'Usine)\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chat Pile [US] Noise rock — Post Tenebras Rock
+DTSTART;VALUE=DATE:20270218
+UID:ec5d7e5a-d734-5093-aaa6-852c7a73ce91
+DESCRIPTION:https://ptrnet.ch/evenement/chat-pile/
+LOCATION:Post Tenebras Rock (L'Usine)\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jet­Lag Gang reggaeton y perreo — Post Tenebras Rock
+DTSTART;VALUE=DATE:20270219
+UID:2a6b703f-8b1c-5e63-a65d-04382b776466
+DESCRIPTION:https://ptrnet.ch/evenement/jetlag-gang/
+LOCATION:Post Tenebras Rock (L'Usine)\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Peaches [CA] Electroclash x Les Créatives — Post Tenebras Rock
+DTSTART;VALUE=DATE:20270223
+UID:037de0be-a25f-5136-b1ca-a0dae8aa25db
+DESCRIPTION:https://ptrnet.ch/evenement/peaches/
+LOCATION:Post Tenebras Rock (L'Usine)\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PROMETHEE – Fare­well show ! — Post Tenebras Rock
+DTSTART;VALUE=DATE:20270313
+UID:7d4df293-9a90-5f11-b0e7-e3b130209ddb
+DESCRIPTION:https://ptrnet.ch/evenement/promethee-farewell-show/
+LOCATION:Post Tenebras Rock (L'Usine)\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jean­Jass [Belgique] Rap x TCO — Post Tenebras Rock
+DTSTART;VALUE=DATE:20270320
+UID:e6a3b1a0-d53e-5f46-b31c-97fa8c22421f
+DESCRIPTION:https://ptrnet.ch/evenement/jeanjass/
+LOCATION:Post Tenebras Rock (L'Usine)\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Coil­guns [CH] Noise rock — Post Tenebras Rock
+DTSTART;VALUE=DATE:20270325
+UID:c76370e3-8bbf-5087-ad5d-67817295b1ff
+DESCRIPTION:https://ptrnet.ch/evenement/coilguns/
+LOCATION:Post Tenebras Rock (L'Usine)\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kalash Cri­mi­nel [FR] Rap hardcore / Trap / Drill x TCO Prod 
+ — Post Tenebras Rock
+DTSTART;VALUE=DATE:20270403
+UID:138ce9bb-a4c7-5d12-8fd3-9a7d745e30b5
+DESCRIPTION:https://ptrnet.ch/evenement/kalash-criminel/
+LOCATION:Post Tenebras Rock (L'Usine)\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:RnBoi [FR] RnB — Post Tenebras Rock
+DTSTART;VALUE=DATE:20270417
+UID:ee6a4448-c858-5edc-a93f-aee289bf98cd
+DESCRIPTION:https://ptrnet.ch/evenement/rnboi/
+LOCATION:Post Tenebras Rock (L'Usine)\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tex­tures [NL] Progressive metalcore — Post Tenebras Rock
+DTSTART;VALUE=DATE:20270508
+UID:b4ea92bc-d2a6-5b59-9c30-abcdcf1f83e3
+DESCRIPTION:https://ptrnet.ch/evenement/textures/
+LOCATION:Post Tenebras Rock (L'Usine)\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:La Yegros [AR] Nu-Cumbia — Post Tenebras Rock
+DTSTART;VALUE=DATE:20270514
+UID:10f81d5e-1b0a-5b29-bbfb-f31a3c5263e9
+DESCRIPTION:https://ptrnet.ch/evenement/la-yegros-2/
+LOCATION:Post Tenebras Rock (L'Usine)\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bird­Pen [UK] Pop rock — Post Tenebras Rock
+DTSTART;VALUE=DATE:20270522
+UID:1ccdfb66-f4b3-5467-b64c-2a86770f3f34
+DESCRIPTION:https://ptrnet.ch/evenement/birdpen/
+LOCATION:Post Tenebras Rock (L'Usine)\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neu­ro­sis [US] Post metal Alhambra — Post Tenebras Rock
+DTSTART;VALUE=DATE:20270621
+UID:9e0bc122-2547-569a-9048-07865edf6969
+DESCRIPTION:https://ptrnet.ch/evenement/neurosis/
+LOCATION:Post Tenebras Rock (L'Usine)\, Genève
 END:VEVENT
 END:VCALENDAR
