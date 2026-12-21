@@ -548,12 +548,11 @@ DESCRIPTION:https://www.folklor.club/events/
 LOCATION:Folklor\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Lord Bishop Rocks//DÏRT BÖUND Hendrixian Motör Funk — Les Cit
- rons Masqués
-DTSTART;VALUE=DATE:20261219
-UID:d4386ff7-6bc4-50fa-985f-22a27661cf16
-DESCRIPTION:https://citronsmasques.ch/events/lord-bishop-rocks/
-LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+SUMMARY:Horizon 2027 — Folklor
+DTSTART;VALUE=DATE:20270102
+UID:7c9a9d91-9c1a-5ab0-9b74-3a28b0d14207
+DESCRIPTION:https://www.folklor.club/events/
+LOCATION:Folklor\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Portobello Citrons Market Fenêtre de l’avant Expo/brocante — 
@@ -1046,6 +1045,14 @@ SUMMARY:RnBoi [FR] RnB — Post Tenebras Rock
 DTSTART;VALUE=DATE:20270417
 UID:ee6a4448-c858-5edc-a93f-aee289bf98cd
 DESCRIPTION:https://ptrnet.ch/evenement/rnboi/
+LOCATION:Post Tenebras Rock (L'Usine)\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:A Place To Bury Strangers [US] noise rock / shoegaze / psych rock 
+ — Post Tenebras Rock
+DTSTART;VALUE=DATE:20270504
+UID:6b62f9ce-f04d-5043-9b0d-b1bb155f8573
+DESCRIPTION:https://ptrnet.ch/evenement/a-place-to-bury-strangers-2/
 LOCATION:Post Tenebras Rock (L'Usine)\, Genève
 END:VEVENT
 BEGIN:VEVENT
