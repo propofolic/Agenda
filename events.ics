@@ -555,6 +555,20 @@ DESCRIPTION:https://www.folklor.club/events/
 LOCATION:Folklor\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:JayJay & Friends — Folklor
+DTSTART;VALUE=DATE:20270108
+UID:f9e8e16e-a6c0-5156-a9ef-383b34c5c46b
+DESCRIPTION:https://www.folklor.club/events/
+LOCATION:Folklor\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Origine — Folklor
+DTSTART;VALUE=DATE:20270109
+UID:ac732675-e21d-50ca-885c-672a89889581
+DESCRIPTION:https://www.folklor.club/events/
+LOCATION:Folklor\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Portobello Citrons Market Fenêtre de l’avant Expo/brocante — 
  Les Citrons Masqués
 DTSTART;VALUE=DATE:20261222
