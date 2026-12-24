@@ -555,6 +555,13 @@ DESCRIPTION:https://www.folklor.club/events/
 LOCATION:Folklor\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:LCDB de la Riponne — Folklor
+DTSTART;VALUE=DATE:20270107
+UID:e3ad6632-20d1-5d65-bdb4-3eef0e1c00f6
+DESCRIPTION:https://www.folklor.club/events/
+LOCATION:Folklor\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:JayJay & Friends — Folklor
 DTSTART;VALUE=DATE:20270108
 UID:f9e8e16e-a6c0-5156-a9ef-383b34c5c46b
@@ -565,6 +572,13 @@ BEGIN:VEVENT
 SUMMARY:Origine — Folklor
 DTSTART;VALUE=DATE:20270109
 UID:ac732675-e21d-50ca-885c-672a89889581
+DESCRIPTION:https://www.folklor.club/events/
+LOCATION:Folklor\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Le b2b de Vintage Franky — Folklor
+DTSTART;VALUE=DATE:20270114
+UID:f0a8e66d-1cfc-52fb-baf6-3b992b2f2136
 DESCRIPTION:https://www.folklor.club/events/
 LOCATION:Folklor\, Lausanne
 END:VEVENT
@@ -583,18 +597,53 @@ DESCRIPTION:https://www.folklor.club/events/
 LOCATION:Folklor\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Portobello Citrons Market Fenêtre de l’avant Expo/brocante — 
- Les Citrons Masqués
-DTSTART;VALUE=DATE:20261222
-UID:587fa53b-83b8-5ebf-b391-f92fe6e21a3a
-DESCRIPTION:https://citronsmasques.ch/events/portobello-citrons-market/
-LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+SUMMARY:Electric Playground — Folklor
+DTSTART;VALUE=DATE:20270122
+UID:eebc4ff8-4007-5d07-ae5a-0b3d56b2244a
+DESCRIPTION:https://www.folklor.club/events/
+LOCATION:Folklor\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Folklor Nation — Folklor
+DTSTART;VALUE=DATE:20270123
+UID:6e1bbd05-567c-5d10-9ca7-a27a86f98a6f
+DESCRIPTION:https://www.folklor.club/events/
+LOCATION:Folklor\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Studio — Folklor
+DTSTART;VALUE=DATE:20270128
+UID:dc072fc4-09e4-5b6e-8c77-c994f72eede3
+DESCRIPTION:https://www.folklor.club/events/
+LOCATION:Folklor\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Evermas x Chromatic — Folklor
+DTSTART;VALUE=DATE:20270129
+UID:48880b2d-0cc1-5d77-b323-e7ae2c865e55
+DESCRIPTION:https://www.folklor.club/events/
+LOCATION:Folklor\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bliss — Folklor
+DTSTART;VALUE=DATE:20270130
+UID:6daf02ce-5990-5e52-8939-b11b45cc6882
+DESCRIPTION:https://www.folklor.club/events/
+LOCATION:Folklor\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Portobello Citrons Market Brocante — Les Citrons Masqués
 DTSTART;VALUE=DATE:20261223
 UID:356c515b-595a-551c-a543-9b156f72fff0
 DESCRIPTION:https://citronsmasques.ch/events/portobello-citrons-market-2/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Portobello Citrons Market Fenêtre de l’avant Expo/brocante — 
+ Les Citrons Masqués
+DTSTART;VALUE=DATE:20261226
+UID:587fa53b-83b8-5ebf-b391-f92fe6e21a3a
+DESCRIPTION:https://citronsmasques.ch/events/portobello-citrons-market/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
