@@ -513,13 +513,6 @@ DESCRIPTION:https://www.leromandie.ch/event/on-stage-namir-faustine
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:After Lokal — Folklor
-DTSTART;VALUE=DATE:20261224
-UID:dcd70081-5a69-555e-9542-713d436e9192
-DESCRIPTION:https://www.folklor.club/events/
-LOCATION:Folklor\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Liquid Dimensions XMAS EDITION — Folklor
 DTSTART;VALUE=DATE:20261225
 UID:e64d7e1e-d3d0-5a6d-90ee-320ca00810e2
@@ -630,13 +623,6 @@ DTSTART;VALUE=DATE:20270130
 UID:6daf02ce-5990-5e52-8939-b11b45cc6882
 DESCRIPTION:https://www.folklor.club/events/
 LOCATION:Folklor\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Portobello Citrons Market Brocante — Les Citrons Masqués
-DTSTART;VALUE=DATE:20261223
-UID:356c515b-595a-551c-a543-9b156f72fff0
-DESCRIPTION:https://citronsmasques.ch/events/portobello-citrons-market-2/
-LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Portobello Citrons Market Fenêtre de l’avant Expo/brocante — 
@@ -767,13 +753,6 @@ DESCRIPTION:https://citronsmasques.ch/events/bobs-not-dead/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Soupe populaire — Le Bout du Monde
-DTSTART;VALUE=DATE:20261224
-UID:3ec7d339-fd6d-5c87-b67d-0159c2b9cae3
-DESCRIPTION:https://www.leboutdumonde.ch/evenements/soupe-populaire-5/
-LOCATION:Le Bout du Monde\, Vevey
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:la Graille — Le Bout du Monde
 DTSTART;VALUE=DATE:20261227
 UID:39a154fa-e1a7-5ade-ae92-2e4465d1ee18
@@ -847,11 +826,18 @@ DESCRIPTION:https://www.leboutdumonde.ch/evenements/titres/
 LOCATION:Le Bout du Monde\, Vevey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:DISCO DE NOËL — Le Rez-Usine
-DTSTART;VALUE=DATE:20261224
-UID:e69bd238-c97a-57dc-a82a-3645198956c6
-DESCRIPTION:https://rez-usine.ch/portfolio-item/24-12-26-disco-de-noel/
-LOCATION:Le Rez-Usine\, Genève
+SUMMARY:Sinikka — Le Bout du Monde
+DTSTART;VALUE=DATE:20270123
+UID:0407bd48-4de7-583b-b768-38de2e33fbef
+DESCRIPTION:https://www.leboutdumonde.ch/evenements/sinikka/
+LOCATION:Le Bout du Monde\, Vevey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:le blagouille — Le Bout du Monde
+DTSTART;VALUE=DATE:20270127
+UID:57e8da6d-19f3-5ea3-b53c-9fdd68381e7a
+DESCRIPTION:https://www.leboutdumonde.ch/evenements/le-blagouille-2/
+LOCATION:Le Bout du Monde\, Vevey
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[REZ-ZOO-DOUZE] NYE: SIAMO 7U77I 2027 — Le Rez-Usine
