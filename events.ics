@@ -513,13 +513,6 @@ DESCRIPTION:https://www.leromandie.ch/event/on-stage-namir-faustine
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Liquid Dimensions XMAS EDITION — Folklor
-DTSTART;VALUE=DATE:20261225
-UID:e64d7e1e-d3d0-5a6d-90ee-320ca00810e2
-DESCRIPTION:https://www.folklor.club/events/
-LOCATION:Folklor\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Groove & Juicy — Folklor
 DTSTART;VALUE=DATE:20261226
 UID:7dfc55d8-3ce7-59c6-932d-966a08c2bfe8
@@ -640,6 +633,13 @@ DESCRIPTION:https://citronsmasques.ch/events/lords-of-queen/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Ü French pop — Les Citrons Masqués
+DTSTART;VALUE=DATE:20270115
+UID:f7dd04c9-d128-58eb-a936-3b1fa4743f5d
+DESCRIPTION:https://citronsmasques.ch/events/u/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:B sharp(B#) & Sounds Like Rabbits Rock — Les Citrons Masqués
 DTSTART;VALUE=DATE:20270116
 UID:d7411ebc-d943-5859-bbad-76038ac2e005
@@ -700,10 +700,10 @@ DESCRIPTION:https://citronsmasques.ch/events/cece-tripodo-it/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Les dériveur·euse·s & Lady in red Performance Poétique Musical
- e — Les Citrons Masqués
+SUMMARY:Les dériveur·euse·s Performance Poétique Musicale — Les Citr
+ ons Masqués
 DTSTART;VALUE=DATE:20270220
-UID:e1f0483e-7850-5e7c-8bcc-7744bf3e6b7b
+UID:330f80dd-691e-5777-930f-c02e9d63c873
 DESCRIPTION:https://citronsmasques.ch/events/les-deriveur%c2%b7euse%c2%b7s
  -lady-in-red/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
@@ -739,10 +739,31 @@ DESCRIPTION:https://citronsmasques.ch/events/caosonora-chile-cl-berlin-gue
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:NOVAJAM Jazz — Les Citrons Masqués
+DTSTART;VALUE=DATE:20270326
+UID:4a470333-3a17-5eff-a7dc-d175da10478c
+DESCRIPTION:https://citronsmasques.ch/events/novajam/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:IPHAZE/  Kippu & guest Drum&Bass — Les Citrons Masqués
 DTSTART;VALUE=DATE:20270327
 UID:2889020f-5cc5-5dc8-8469-c3509691ac2b
 DESCRIPTION:https://citronsmasques.ch/events/iphaze-live-set-kippu-guests/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Napata Afro pop — Les Citrons Masqués
+DTSTART;VALUE=DATE:20270402
+UID:b4de8764-3a82-5875-bb7d-38253e97fa39
+DESCRIPTION:https://citronsmasques.ch/events/napata/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NOVAJAM Jazz standars — Les Citrons Masqués
+DTSTART;VALUE=DATE:20270416
+UID:f1626690-5b56-529e-869e-18cbe11e4b0d
+DESCRIPTION:https://citronsmasques.ch/events/novajam-2/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
