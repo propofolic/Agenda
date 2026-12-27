@@ -513,13 +513,6 @@ DESCRIPTION:https://www.leromandie.ch/event/on-stage-namir-faustine
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Groove & Juicy — Folklor
-DTSTART;VALUE=DATE:20261226
-UID:7dfc55d8-3ce7-59c6-932d-966a08c2bfe8
-DESCRIPTION:https://www.folklor.club/events/
-LOCATION:Folklor\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:NYE – Tribute to Studio 54 — Folklor
 DTSTART;VALUE=DATE:20261231
 UID:09a16a89-3a00-5e08-8d82-0854b3825765
@@ -616,14 +609,6 @@ DTSTART;VALUE=DATE:20270130
 UID:6daf02ce-5990-5e52-8939-b11b45cc6882
 DESCRIPTION:https://www.folklor.club/events/
 LOCATION:Folklor\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Portobello Citrons Market Fenêtre de l’avant Expo/brocante — 
- Les Citrons Masqués
-DTSTART;VALUE=DATE:20261226
-UID:587fa53b-83b8-5ebf-b391-f92fe6e21a3a
-DESCRIPTION:https://citronsmasques.ch/events/portobello-citrons-market/
-LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sounds Of Queen Tribute Queen — Les Citrons Masqués
@@ -998,13 +983,6 @@ DTSTART;VALUE=DATE:20270224
 UID:50536ba1-2c7a-513b-b207-970d93a31c80
 DESCRIPTION:https://www.la-breche.fun/events/24-02-2027
 LOCATION:La Brèche\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:LA GRAVERIE DE NOËL — La Gravière
-DTSTART;VALUE=DATE:20261226
-UID:22086672-adcd-5fa4-8f73-b5ed1e43ed2f
-DESCRIPTION:https://lagraviere.ch/evenement/la-graverie-de-noel/
-LOCATION:La Gravière\, Genève
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:GECA X LIVE! — La Gravière
