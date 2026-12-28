@@ -678,9 +678,9 @@ DESCRIPTION:https://citronsmasques.ch/events/giufa-it/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Cece Tripodo [it] Folk satyrique — Les Citrons Masqués
+SUMMARY:Cecè Tripodo [It] Folk satyrique — Les Citrons Masqués
 DTSTART;VALUE=DATE:20270219
-UID:f8860aee-3f94-53c1-9b5e-7038199ddaf5
+UID:fdbbab1c-f6ce-512f-94a7-caf52dfa902b
 DESCRIPTION:https://citronsmasques.ch/events/cece-tripodo-it/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
@@ -757,13 +757,6 @@ DTSTART;VALUE=DATE:20270508
 UID:add89638-e6d2-5ad3-9014-4e5ab5b937b4
 DESCRIPTION:https://citronsmasques.ch/events/bobs-not-dead/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:la Graille — Le Bout du Monde
-DTSTART;VALUE=DATE:20261227
-UID:39a154fa-e1a7-5ade-ae92-2e4465d1ee18
-DESCRIPTION:https://www.leboutdumonde.ch/evenements/la-graille-21/
-LOCATION:Le Bout du Monde\, Vevey
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Fermé le 31.12 et le 01.01 — Le Bout du Monde
@@ -843,6 +836,20 @@ SUMMARY:le blagouille — Le Bout du Monde
 DTSTART;VALUE=DATE:20270127
 UID:57e8da6d-19f3-5ea3-b53c-9fdd68381e7a
 DESCRIPTION:https://www.leboutdumonde.ch/evenements/le-blagouille-2/
+LOCATION:Le Bout du Monde\, Vevey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Anita Bakiu — Le Bout du Monde
+DTSTART;VALUE=DATE:20270129
+UID:2652cea6-f335-5bf2-92e9-97ef26781729
+DESCRIPTION:https://www.leboutdumonde.ch/evenements/anita-bakiu/
+LOCATION:Le Bout du Monde\, Vevey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:la graille — Le Bout du Monde
+DTSTART;VALUE=DATE:20270131
+UID:1314223c-e934-579a-917f-ef788ec9073a
+DESCRIPTION:https://www.leboutdumonde.ch/evenements/la-graille-22/
 LOCATION:Le Bout du Monde\, Vevey
 END:VEVENT
 BEGIN:VEVENT
