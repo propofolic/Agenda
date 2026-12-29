@@ -992,20 +992,6 @@ DESCRIPTION:https://www.la-breche.fun/events/24-02-2027
 LOCATION:La Brèche\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:GECA X LIVE! — La Gravière
-DTSTART;VALUE=DATE:20270114
-UID:fe922af4-757a-5b43-b265-ec043c3e1f6c
-DESCRIPTION:https://lagraviere.ch/evenement/geca-x-live-2/
-LOCATION:La Gravière\, Genève
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:COMPLET // HIP HOP LIVE! — La Gravière
-DTSTART;VALUE=DATE:20270416
-UID:9a2e7cb3-3e0a-552a-a414-24f7fbadbd15
-DESCRIPTION:https://lagraviere.ch/evenement/hip-hop-live-23/
-LOCATION:La Gravière\, Genève
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Lez’Arts Murailles Fes­ti­val 2027 Sludge / Stoner / Rock exp
  érimental / Doom Norna [SE/CH] Sludge Six Months of Sun [CH] Stoner metal
   DOR [CH] Rock expérimental / Progressif TERM [FR/CH] Post-Sludge — Pos
