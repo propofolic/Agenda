@@ -745,10 +745,40 @@ DESCRIPTION:https://citronsmasques.ch/events/napata/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Snurfu & Kipon Hell Rock Hard — Les Citrons Masqués
+DTSTART;VALUE=DATE:20270403
+UID:46156524-37fb-5d2d-8c77-1c7488531e63
+DESCRIPTION:https://citronsmasques.ch/events/snurfu-kipon-hell/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Drifting Souls Cover rock — Les Citrons Masqués
+DTSTART;VALUE=DATE:20270409
+UID:279c3e17-4057-5179-a6fe-97c30f9564f6
+DESCRIPTION:https://citronsmasques.ch/events/the-drifting-souls/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MELTIN’ Dub jungle — Les Citrons Masqués
+DTSTART;VALUE=DATE:20270410
+UID:df8a1721-309f-5eb3-822f-44e177cc5b7a
+DESCRIPTION:https://citronsmasques.ch/events/meltin/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:NOVAJAM Jazz standars — Les Citrons Masqués
 DTSTART;VALUE=DATE:20270416
 UID:f1626690-5b56-529e-869e-18cbe11e4b0d
 DESCRIPTION:https://citronsmasques.ch/events/novajam-2/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CLARKSDALE BLUES BAND & JeFFLaG Rock & Blues — Les Citrons Masqu
+ és
+DTSTART;VALUE=DATE:20270417
+UID:25302375-7b9d-55a3-9ea5-6431f60a973d
+DESCRIPTION:https://citronsmasques.ch/events/clarksdale-blues-band-jefflag
+ /
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
@@ -990,6 +1020,20 @@ DTSTART;VALUE=DATE:20270224
 UID:50536ba1-2c7a-513b-b207-970d93a31c80
 DESCRIPTION:https://www.la-breche.fun/events/24-02-2027
 LOCATION:La Brèche\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:GECA X LIVE! — La Gravière
+DTSTART;VALUE=DATE:20270114
+UID:fe922af4-757a-5b43-b265-ec043c3e1f6c
+DESCRIPTION:https://lagraviere.ch/evenement/geca-x-live-2/
+LOCATION:La Gravière\, Genève
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:COMPLET // HIP HOP LIVE! — La Gravière
+DTSTART;VALUE=DATE:20270416
+UID:9a2e7cb3-3e0a-552a-a414-24f7fbadbd15
+DESCRIPTION:https://lagraviere.ch/evenement/hip-hop-live-23/
+LOCATION:La Gravière\, Genève
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lez’Arts Murailles Fes­ti­val 2027 Sludge / Stoner / Rock exp
