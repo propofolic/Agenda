@@ -701,6 +701,14 @@ DESCRIPTION:https://citronsmasques.ch/events/claude-bourbon-guest/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:OLYMPIA danse classique\, contemporaine et urbaine\, chant lyrique
+  et variété — Les Citrons Masqués
+DTSTART;VALUE=DATE:20270227
+UID:bc0b9631-d1c1-55f2-9bde-8ce4063518a3
+DESCRIPTION:https://citronsmasques.ch/events/olympia/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Ernestine Mermet pop/jazz/metal — Les Citrons Masqués
 DTSTART;VALUE=DATE:20270312
 UID:0e7c2746-9db7-527c-93d9-9b0e3f878154
@@ -759,9 +767,9 @@ DESCRIPTION:https://citronsmasques.ch/events/the-drifting-souls/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:MELTIN’ Dub jungle — Les Citrons Masqués
+SUMMARY:KONECTSON & MC.DANDAN Dub jungle — Les Citrons Masqués
 DTSTART;VALUE=DATE:20270410
-UID:df8a1721-309f-5eb3-822f-44e177cc5b7a
+UID:14287139-40da-5ef4-b1f1-51c99333afab
 DESCRIPTION:https://citronsmasques.ch/events/meltin/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
@@ -773,12 +781,31 @@ DESCRIPTION:https://citronsmasques.ch/events/novajam-2/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:CLARKSDALE BLUES BAND & JeFFLaG Rock & Blues — Les Citrons Masqu
- és
+SUMMARY:Tropic Spleen & JeFFLaG Pop rock — Les Citrons Masqués
 DTSTART;VALUE=DATE:20270417
-UID:25302375-7b9d-55a3-9ea5-6431f60a973d
-DESCRIPTION:https://citronsmasques.ch/events/clarksdale-blues-band-jefflag
- /
+UID:f6db5123-2783-5faf-82b6-a8e8ccca926f
+DESCRIPTION:https://citronsmasques.ch/events/tropic-spleen-jefflag/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rachel Croft & Band Indie rock — Les Citrons Masqués
+DTSTART;VALUE=DATE:20270423
+UID:6629bf3a-43f5-5e3b-ad70-d799f4a965b4
+DESCRIPTION:https://citronsmasques.ch/events/rachel-croft-band/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:KADDOUR Electro Raï — Les Citrons Masqués
+DTSTART;VALUE=DATE:20270424
+UID:e30a109f-bdc3-5ec9-b622-6ad464108d09
+DESCRIPTION:https://citronsmasques.ch/events/kaddour/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Solstice Techno — Les Citrons Masqués
+DTSTART;VALUE=DATE:20270430
+UID:aa74eb1c-be32-5928-abf0-270c83071023
+DESCRIPTION:https://citronsmasques.ch/events/solstice/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
