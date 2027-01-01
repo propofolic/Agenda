@@ -513,13 +513,6 @@ DESCRIPTION:https://www.leromandie.ch/event/on-stage-namir-faustine
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:NYE – Tribute to Studio 54 — Folklor
-DTSTART;VALUE=DATE:20261231
-UID:09a16a89-3a00-5e08-8d82-0854b3825765
-DESCRIPTION:https://www.folklor.club/events/
-LOCATION:Folklor\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Disco Fantasy — Folklor
 DTSTART;VALUE=DATE:20270101
 UID:ac91398b-40d4-52f4-8bd8-277934f5c011
@@ -663,6 +656,14 @@ DESCRIPTION:https://citronsmasques.ch/events/dune-aurora-i-nevborn/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:La Scène est à vous ! jam session/scène ouverte — Les Citrons
+  Masqués
+DTSTART;VALUE=DATE:20270212
+UID:d8f130d8-5747-563f-a1cd-b7d8572da478
+DESCRIPTION:https://citronsmasques.ch/events/la-scene-est-a-vous-7/
+LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Phoïbos AZRAL SCORPIOLOCO (Goa Psytrance Progressive Techno) — 
  Les Citrons Masqués
 DTSTART;VALUE=DATE:20270213
@@ -675,13 +676,6 @@ SUMMARY:Giufà (IT) Gipsy Rock\, Ska\, Punk — Les Citrons Masqués
 DTSTART;VALUE=DATE:20270218
 UID:05bf4cd8-b479-5b15-bf9f-5fde62058a82
 DESCRIPTION:https://citronsmasques.ch/events/giufa-it/
-LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cecè Tripodo [It] Folk satyrique — Les Citrons Masqués
-DTSTART;VALUE=DATE:20270219
-UID:fdbbab1c-f6ce-512f-94a7-caf52dfa902b
-DESCRIPTION:https://citronsmasques.ch/events/cece-tripodo-it/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
 END:VEVENT
 BEGIN:VEVENT
@@ -908,14 +902,6 @@ DTSTART;VALUE=DATE:20270131
 UID:1314223c-e934-579a-917f-ef788ec9073a
 DESCRIPTION:https://www.leboutdumonde.ch/evenements/la-graille-22/
 LOCATION:Le Bout du Monde\, Vevey
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[REZ-ZOO-DOUZE] NYE: SIAMO 7U77I 2027 — Le Rez-Usine
-DTSTART;VALUE=DATE:20261231
-UID:711e559b-9da9-5622-a669-e3510f26d15e
-DESCRIPTION:https://rez-usine.ch/portfolio-item/31-12-26-rez-zoo-douze-nye
- -siamo-7u77i-2027/
-LOCATION:Le Rez-Usine\, Genève
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:GOULAMAS’K + 8°6 CREW + SKARFACE + SIXYKA — Le Rez-Usine
