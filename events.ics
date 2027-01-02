@@ -513,13 +513,6 @@ DESCRIPTION:https://www.leromandie.ch/event/on-stage-namir-faustine
 LOCATION:Le Romandie\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Disco Fantasy — Folklor
-DTSTART;VALUE=DATE:20270101
-UID:ac91398b-40d4-52f4-8bd8-277934f5c011
-DESCRIPTION:https://www.folklor.club/events/
-LOCATION:Folklor\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Horizon 2027 — Folklor
 DTSTART;VALUE=DATE:20270102
 UID:7c9a9d91-9c1a-5ab0-9b74-3a28b0d14207
@@ -808,14 +801,6 @@ DTSTART;VALUE=DATE:20270508
 UID:add89638-e6d2-5ad3-9014-4e5ab5b937b4
 DESCRIPTION:https://citronsmasques.ch/events/bobs-not-dead/
 LOCATION:Les Citrons Masqués\, Yverdon-les-Bains
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Fermé le 31.12 et le 01.01 — Le Bout du Monde
-DTSTART;VALUE=DATE:20270101
-UID:b09abb74-7b5f-5950-8bf8-154bb85cc10d
-DESCRIPTION:https://www.leboutdumonde.ch/evenements/ferme-le-31-12-et-le-0
- 1-01/
-LOCATION:Le Bout du Monde\, Vevey
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Drink&Draw — Le Bout du Monde
